@@ -1,10 +1,9 @@
 **NOTE:** Since March 2023, `obs-studio` uses an updated build system on macOS that automated most steps required in old build systems. Build instructions for the legacy build system are retained in this document, albeit in a simplified form reflecting the suggested way macOS builds should be approached.
 
 ## Prerequisites
-* macOS 12.0 (for Xcode versions _up to and including 14.2_)
-* macOS 13.0 (for Xcode versions _after and including 14.3_)
-* Xcode 14.2 or newer
-* CMake 3.24 or newer
+* macOS 14.1 (minimum: macOS 13.1)
+* Xcode 15.0.1 (minimum: Xcode 14.2)
+* CMake 3.27 (minimum: CMake 3.25)
 * CCache 4.8 or newer (_Optional_)
 
 ## Configuring Build Project
@@ -30,7 +29,14 @@
 Alternatively the project can also be built on the command line:
 
 1. Change into the generated build directory (`build_macos`)
-2. Run `xcodebuild -configuration <Debug|Release|RelWithDebInfo|MinSizeRel> -scheme obs-studio -parallelizeTargets -destination "generic/platform=macOS,name=Any Mac"`
+2. Run `xcodebuild`:
+```
+xcodebuild
+  -configuration <Debug|Release|RelWithDebInfo|MinSizeRel>
+  -scheme obs-studio
+  -parallelizeTargets
+  -destination "generic/platform=macOS,name=Any Mac"
+```
 3. Run the app via `open UI/<Debug|Release|RelWithDebInfo|MinSizeRel>/OBS.app`
 
 **HINT:** You can install the tool `xcbeautify` to make the `xcodebuild` output more readable - the suggested way to run the build command changes slightly in that case: `set -o pipefail && <xcodebuild command> 2>&1 | xcbeautify`
@@ -55,10 +61,44 @@ To generate optimised and fully codesigned application bundles, use the archive 
 
 ## Custom Build Options
 
-Custom build options can be provided to CMake after specifying the CMake preset:
+Custom build options should be provided by a user preset file:
 
-* Either specify them directly as cache variables, e.g. `cmake --preset macos -DENABLE_BROWSER:BOOL=OFF`
-* OR run the CLI UI with a preset to change options directly: `ccmake --preset macos` 
+1. Create a file called `CMakeUserPresets.json` in the project root directory:
+
+```
+{
+  "version": 5,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 27,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "custom-obs",
+      "displayName": "Custom macOS",
+      "description": "Custom macOS build",
+      "inherits": ["macos"],
+      "condition": {
+        "type": "equals",
+        "lhs": "${hostSystemName}",
+        "rhs": "Darwin"
+      },
+      "generator": "Xcode",
+      "binaryDir": "${sourceDir}/build_macos",
+      "cacheVariables": {
+        [...]
+      }
+    }
+  ]
+}
+```
+2. Add desired cache variables to the `cacheVariables` object in the JSON file
+3. Configure the project with the new custom preset, e.g. `cmake --preset custom-obs`
+
+Any amount of custom presets can be set up this way including presets that inherit from other custom-presets.
+
+**HINT:** If just a single variable should be overridden, cache variables can still be specified directly when invoking CMake, e.g. `cmake --preset macos -DENABLE_BROWSER:BOOL=OFF`. This includes changing cache variables with the Terminal GUI tool `ccmake`.
 
 ## Codesigning
 
