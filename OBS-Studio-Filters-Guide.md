@@ -1,1 +1,1 @@
-[https://github.com/obsproject/obs-studio/wiki/Filters-Guide](https://github.com/obsproject/obs-studio/wiki/Filters-Guide)
+This page has moved to https://obsproject.com/kb/filters-guide

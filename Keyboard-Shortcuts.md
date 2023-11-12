@@ -1,1 +1,1 @@
-This page was moved to the [knowledge base](https://obsproject.com/kb/keyboard-shortcuts).1. 
+This page has moved to https://obsproject.com/kb/keyboard-shortcuts.
