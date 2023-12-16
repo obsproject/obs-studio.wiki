@@ -86,7 +86,7 @@ Please see the build instructions for:
     
     You will need to install the kernel headers package of your actual kernel beforehand or the module will not be completely installed.
     ```bash
-    sudo pacman -Sy v4l2loopback-dkms
+    sudo pacman -S v4l2loopback-dkms
     ```
 
   OBS Studio will normally load the module while starting the virtual camera if the module was not already loaded.
