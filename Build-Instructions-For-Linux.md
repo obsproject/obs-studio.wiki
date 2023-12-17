@@ -36,7 +36,7 @@ Available CMake configuration variables can be found in the [CMake build system 
 * Ninja
 * *Optional:* Ccache to improve compilation speeds on consecutive builds
 * For browser source and browser panel support, the pre-built CEF framework is needed:
-  * Chromium Embedded Framework (CEF) [x86_64](https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux64.tar.bz2) - This is handled automatically with the Linux dependencies script.
+  * Chromium Embedded Framework (CEF) [x86_64](https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz) - This is handled automatically with the Linux dependencies script.
 * Several additional dependencies (see step 2 below)
 
 ### Build procedure
@@ -211,8 +211,8 @@ Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or ca
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux64.tar.bz2
-      tar -xjf ./cef_binary_5060_linux64.tar.bz2
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
+      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
@@ -306,8 +306,8 @@ sudo dnf install \
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux64.tar.bz2
-      tar -xjf ./cef_binary_5060_linux64.tar.bz2
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
+      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
@@ -367,8 +367,8 @@ sudo dnf install \
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux64.tar.bz2
-      tar -xjf ./cef_binary_5060_linux64.tar.bz2
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
+      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
@@ -397,8 +397,8 @@ sudo dnf install \
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux64.tar.bz2
-      tar -xjf ./cef_binary_5060_linux64.tar.bz2
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
+      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
