@@ -1,8 +1,8 @@
 **NOTE:** Since March 2023, `obs-studio` uses an updated build system on macOS that automated most steps required in old build systems. Build instructions for the legacy build system are retained in this document, albeit in a simplified form reflecting the suggested way macOS builds should be approached.
 
 ## Prerequisites
-* macOS 14.1 (minimum: macOS 13.1)
-* Xcode 15.0.1 (minimum: Xcode 14.2)
+* macOS 14.1 (minimum: macOS 13.5)
+* Xcode 15.1
 * CMake 3.27 (minimum: CMake 3.25)
 * CCache 4.8 or newer (_Optional_)
 
