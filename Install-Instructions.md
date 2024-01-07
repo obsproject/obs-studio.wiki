@@ -82,6 +82,10 @@ Please see the build instructions for:
     ```bash
     sudo dnf install kmod-v4l2loopback
     ```
+    Or, if you are on Fedora Silverblue/Kinoite:
+    ```bash
+    rpm-ostree install kmod-v4l2loopback
+    ```
   * Arch Linux-based/Manjaro:
     
     You will need to install the kernel headers package of your actual kernel beforehand or the module will not be completely installed.
