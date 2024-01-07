@@ -82,7 +82,7 @@ Please see the build instructions for:
     ```bash
     sudo dnf install kmod-v4l2loopback
     ```
-    Or, if you are on Fedora Silverblue/Kinoite:
+  * Fedora Silverblue/Kinoite:
     ```bash
     rpm-ostree install kmod-v4l2loopback
     ```
