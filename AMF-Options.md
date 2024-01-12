@@ -1,19 +1,75 @@
-**i = int (whole number),**
-**b = boolean (true/false)**
-
-Parameters and options are written as such:
+Parameters and options are written as such in the config window:
 
 `Usage=transcoding Quality=speed`
 
+Parameter types:
+
+*i = int (whole number),
+*b = boolean (true/false),
+*s = string**
+
+This table is currently only complete for H.264. 
+
 ## General
 
-Parameter | Options | Default | Explanation
--- | -- | -- | --
-**Usage**| transcoding, ultralowlatency, lowlatency, webcam | Transcoding | Changes a lot of settings based on usage. Highly recommend sticking to "transcoding".
-**Quality**| speed, balanced, quality | Quality | Controls the speed vs quality. **Note: Can fall back to faster presets if throughput is too high vs max throughput.**
-**Profile**| main, high, constrained_baseline, constrained_high | High | h264 profile. "High" should work for all modern devices (think iphone 4 and later).
-**ProfileLevel** | i (10-62) | 42 (4.2) | H264 profile level. Specifies constraints for decode.
-**MaxNumRefFrames** | i | 4 | Limits the max number of reference frames (0-16). This max is also limited by hardware and h264 levels. More ref frames means more encoder work, but potentially better compression. Stick to 4 or less, for the sake of compatibility and profile conformity. The encoder is currently likely to use a single reference frame unless b-frames are active.
+<!-- This one needs multiple lines in table cell. We can only do it on HTML. Well, or maybe a format other than Markdown. -->
+<table class="table table-striped table-bordered">
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Options</th>
+<th>Default</th>
+<th>Explanation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Usage</strong></td>
+<td>transcoding, ultralowlatency, lowlatency, webcam</td>
+<td>Transcoding</td>
+<td>Changes a lot of settings based on usage. Highly recommend sticking to “transcoding”.</td>
+</tr>
+<tr>
+<td><strong>Quality</strong></td>
+<td>speed, balanced, quality</td>
+<td>Quality</td>
+<td>Controls the speed vs quality. <strong>Note: Can fall back to faster presets if throughput is too high vs max throughput.</strong></td>
+</tr>
+<tr>
+<td><strong>Profile</strong></td>
+<td colspan=2>s; Depends on format</td>
+<td>Encoder profile (H.264, H.265, AV1).
+
+* For H.264, the available options are main, high (DEFAULT), constrained_main, constrained_high. High should should work for all modern devices (think iphone 4 and later).
+* For H.265, the available options are main (DEFAULT) and main10.
+* For AV1, only "main" is available.
+
+</td>
+</tr>
+<td><strong>Tier</strong></td>
+<td colspan=2>s; Depends on format</td>
+<td>Encoder tier (H.265). Default is "main", can also be "high".
+</td>
+</tr>
+<tr>
+<td><strong>ProfileLevel</strong></td>
+<td colspan=2>i; Depends on format</td>
+<td>Encoder profile level. Specifies constraints for decode.
+
+* H.264: A number from 10 to 62, standing for level 1 to level 6.2 (not every number is valid). Default is 42 (level 4.2).
+* H.265: A number from 10 to 62, standing for level 1 to level 6.2 (not every number is valid). Default is 62 (level 6.2).
+* AV1: A number from 20 to 73, standing for level 2.0 to level 7.3 (not every number is valid). Default is 62 (level 6.2).
+
+</td>
+</tr>
+<tr>
+<td><strong>MaxNumRefFrames</strong></td>
+<td>i</td>
+<td>4</td>
+<td>Limits the max number of reference frames (0-16). This max is also limited by hardware and h264 levels. More ref frames means more encoder work, but potentially better compression. Stick to 4 or less, for the sake of compatibility and profile conformity. The encoder is currently likely to use a single reference frame unless b-frames are active.</td>
+</tr>
+</tbody>
+</table>
 
 ## Rate Control
 Parameter | Options | Default | Explanation
@@ -28,7 +84,7 @@ Parameter | Options | Default | Explanation
 **MaxQP** | i | 51 | 
 
 ## B-Frames
-**B-Frames and its features currently require RDNA2 (RX 6000 and higher). Seems to currently cause some issues, try 1 or 2.**
+**B-Frames and its features currently require RDNA2 (RX 6000 and higher). Seems to currently cause some issues, try 1 or 2. Only works on H.264.**
 Parameter | Options | Default | Explanation
 -- | -- | -- | --
 **MaxConsecutiveBPictures** | i | 3 (if supported) | Max consecutive b-frames
@@ -39,9 +95,10 @@ Parameter | Options | Default | Explanation
 ## Psy
 Parameter | Options | Default | Explanation
 -- | -- | -- | --
-**DeBlockingFilter** | b | True | Enable/Disable the de-blocking filter.
-**EnableVBAQ** | b | True (Unless CQP) | Adaptive quantization. Prioritize bits to parts of the image humans care about.
+**DeBlockingFilter** | b | True | Enable/Disable the de-blocking filter. Only for H.264.
+**EnableVBAQ** | b | True (Unless CQP) | Adaptive quantization (H.264). Prioritize bits to parts of the image humans care about.
 **HighMotionQualityBoostEnable** | b | False | 
+**HevcEnableVBAQ** | b | True (Unless CQP) | Adaptive quantization (H.265). Yes, AMF made a separate option for it.
 
 ## Motion Estimation
 Parameter | Options | Default | Explanation
@@ -60,3 +117,10 @@ Parameter | Options | Default | Explanation
 **PATemporalAQMode** | Enum 0-2 | 0 (None, off) | PA Temporal adaptive quantization mode. 1 for non-gaming applications, 2 gaming applications.
 **PAHighMotionQualityBoostMode** | Enum 0/1 | 0 (None, off) | PA High motion quality boost mode
 **PACAQStrength** | Enum (0-2) | 1 (medium) | 0=low, 1=med, 2=high. Content Adaptive Quantization (CAQ) strength
+
+## See also
+All the parameter names come directly from the AMD AMF library at https://github.com/GPUOpen-LibrariesAndSDKs/AMF/tree/master/amf. For example, to find how `PATemporalAQMode` is defined, simply use the search box on top to look for `PATemporalAQMode` in the code. That will bring you to a `#define AMF_PA_TAQ_MODE`, so you go on and search for `AMF_PA_TAQ_MODE` in the documentation.
+
+AMF documentation corresponding to sections of this page:
+* "General", "Rate Control", "B frame", "Psy", "Motion Estimation" are documented in codec-specific pages. See [AMF_Video_Encode_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_API.md), [AMF_Video_Encode_HEVC_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_HEVC_API.md), [AMF_Video_Encode_AV1_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_AV1_API.md)
+* "Pre-Analysis" is its own component, documented in [AMF_Video_PreAnalysis_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_PreAnalysis_API.md). It is not dependent on the choice of codec.
