@@ -31,9 +31,11 @@ B-Frames are tiny small in size but lower-quality. In theory, they boost the qua
 More B-frames is slower to encode. More is not necessarily better, so try 1 or 2 first (for 30 fps; maybe scale it for more, e.g. 4 for 120 fps).
 
 ### Pre Analysis
-This option is disabled by default, and it has some impact on GPU performance. If you're running games + obs, please be aware that in game performance will take an additional hit if this is enabled. It disables "VBAQ"; the PAQ component of pre-analysis is supposed to  provide a similar benefit.
+This option is disabled by default, and it has some impact on GPU performance. If you're running games + obs, please be aware that in-game performance will take an additional\* hit if this is enabled. It disables "VBAQ"; the PAQ component of pre-analysis is supposed to  provide a similar benefit.
 
-It essentially works a bit like pseudo two-pass for a short number of frames, and will analyze the incoming video frames to try to make better decisions. Pre-analysis provides scene change detection (so key/intra frames are inserted as needed, reducing the blur spike on scene switch), offers general improvements of quantization decisions on image (if PAQ is enabled) and motion (if high-motion quality boost is enabled).
+\*: Regular video encode runs on a separate part (VCE/VCN) of the AMD GPU. Pre-analysis needs to use the graphical part to work.
+
+It essentially works a bit like pseudo two-pass for a short number of frames, and will analyze the incoming video frames to try to make better decisions. Pre-analysis provides scene change detection (so key/intra frames are inserted as needed, reducing the blur spike on e.g. closing a game’s the map interface), offers general improvements of quantization decisions on image (if PAQ is enabled) and motion (if high-motion quality boost is enabled).
 
 Ref:
 * [AMF PreAnalysis Doc](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_PreAnalysis_API.md)
