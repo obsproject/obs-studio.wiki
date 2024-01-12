@@ -75,7 +75,7 @@ Parameter | Options | Default | Explanation
 **Usage**| transcoding, ultralowlatency, lowlatency, webcam, hq, hqll | Transcoding | Changes a lot of settings based on usage. Highly recommend sticking to "transcoding".
 **Quality**| speed, balanced, quality | Quality | Controls the speed vs quality. **Note: Can fall back to faster presets if throughput is too high vs max throughput.**
 **Profile**| main | main | av1 profile. Can only be main.
-**ProfileLevel** | I (20-73) | 62 (6.2) | AV1 profile level. Specifies constraints for decode.
+**ProfileLevel** | i (20-73) | 62 (6.2) | AV1 profile level. Specifies constraints for decode.
 
 Same deal here: some options really specific, others renamed. 
 
