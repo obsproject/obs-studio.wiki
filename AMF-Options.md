@@ -124,3 +124,5 @@ All the parameter names come directly from the AMD AMF library at https://github
 AMF documentation corresponding to sections of this page:
 * "General", "Rate Control", "B frame", "Psy", "Motion Estimation" are documented in codec-specific pages. See [AMF_Video_Encode_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_API.md), [AMF_Video_Encode_HEVC_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_HEVC_API.md), [AMF_Video_Encode_AV1_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_AV1_API.md)
 * "Pre-Analysis" is its own component, documented in [AMF_Video_PreAnalysis_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_PreAnalysis_API.md). It is not dependent on the choice of codec.
+
+The documentation uses `#define` names for parameters and values. Use the search box on top to convert them into the `L"string"` names.
