@@ -4,9 +4,9 @@ Parameters and options are written as such in the config window:
 
 Parameter types:
 
-*i = int (whole number),
-*b = boolean (true/false),
-*s = string**
+* i = int (whole number),
+* b = boolean (true/false),
+* s = string
 
 This table is currently only complete for H.264. 
 
