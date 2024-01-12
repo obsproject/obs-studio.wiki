@@ -17,23 +17,23 @@ There are times where it could be useful to make some adjustments to the default
 
 ![image](https://user-images.githubusercontent.com/50419942/183474036-974951c4-2135-4338-bfa5-9bda8eba5a86.png)
 
-The input needs to be formatted as such: `parameter=value parameter=value` (space between each).
+The input needs to be formatted as such: `parameter=value parameter=value` (space between each). For instance `RateControlPreanalysisEnable=false EnableVBAQ=false`
 
-For instance `RateControlPreanalysisEnable=false EnableVBAQ=false`
-
-[Simplified list of H264 options.](https://github.com/obsproject/obs-studio/wiki/AMF-Options)
+[Simplified list of AMF options.](https://github.com/obsproject/obs-studio/wiki/AMF-Options)
 
 # Examples
 
 ### B-frames
-Currently it seems that *only* RDNA2 (RX 6000+) has access to B-Frames.
+Only RDNA2 and beyond (RX 6000+) have access to B-Frames.
 
-More b-frames is more difficult to encode, and more is not necessarily better, so try 1 or 2 first.
+B-Frames are tiny small in size but lower-quality. In theory, they boost the quality of motion scenes by allowing more bits to be dedicated to I- and P-frames by saving bits; see this [Big Buck Bunny benchmark](https://codecalamity.com/amd-re-introduces-the-b-frame/). In practice, high-motion gaming footage with fast head turns easily defeat B-frames.
+
+More B-frames is slower to encode. More is not necessarily better, so try 1 or 2 first (for 30 fps; maybe scale it for more, e.g. 4 for 120 fps).
 
 ### Pre Analysis
 This option is disabled by default, and it has some impact on GPU performance. If you're running games + obs, please be aware that in game performance will take an additional hit if this is enabled. It disables "VBAQ"; the PAQ component of pre-analysis is supposed to  provide a similar benefit.
 
-It essentially works a bit like pseudo two-pass for a short number of frames, and will analyze the incoming video frames to try to make better decisions. Pre-analysis provides scene change detection (so key/intra frames are inserted as needed), offers general improvements of quantization decisions on image (if PAQ is enabled) and motion (if high-motion quality boost is enabled).
+It essentially works a bit like pseudo two-pass for a short number of frames, and will analyze the incoming video frames to try to make better decisions. Pre-analysis provides scene change detection (so key/intra frames are inserted as needed, reducing the blur spike on scene switch), offers general improvements of quantization decisions on image (if PAQ is enabled) and motion (if high-motion quality boost is enabled).
 
 Ref:
 * [AMF PreAnalysis Doc](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_PreAnalysis_API.md)
