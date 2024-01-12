@@ -92,11 +92,15 @@ Parameter | Options | Default | Explanation
 **PAHighMotionQualityBoostMode** | Enum 0/1 | 0 (None, off) | PA High motion quality boost mode
 **PACAQStrength** | Enum (0-2) | 1 (medium) | 0=low, 1=med, 2=high. Content Adaptive Quantization (CAQ) strength
 
-## See also
+## References
+### AMF documentation
 All the parameter names come directly from the AMD AMF library at https://github.com/GPUOpen-LibrariesAndSDKs/AMF/tree/master/amf. For example, to find how `PATemporalAQMode` is defined, simply use the search box on top to look for `PATemporalAQMode` in the code. That will bring you to a `#define AMF_PA_TAQ_MODE`, so you go on and search for `AMF_PA_TAQ_MODE` in the documentation.
 
 AMF documentation corresponding to sections of this page:
 * "General", "Rate Control", "B frame", "Psy", "Motion Estimation" are documented in codec-specific pages. See [AMF_Video_Encode_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_API.md), [AMF_Video_Encode_HEVC_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_HEVC_API.md), [AMF_Video_Encode_AV1_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_Encode_AV1_API.md)
 * "Pre-Analysis" is its own component, documented in [AMF_Video_PreAnalysis_API.md](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_PreAnalysis_API.md). It is not dependent on the choice of codec.
 
-The documentation uses `#define` names for parameters and values. Use the search box on top to convert them into the `L"string"` names.
+The AMF documentation uses `#define` names for parameters and values. Use the search box on top to convert them into the `L"string"` names.
+
+## TODOs
+* Evaluate the "HQ" usage mode, which sacrifices throughput for quality.
