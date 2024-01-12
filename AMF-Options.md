@@ -5,6 +5,7 @@ Parameters and options are written as such in the config window:
 Parameter types:
 
 * i = int (whole number),
+  * enum is also whole number. technically means something non-numeric, but...
 * b = boolean (true/false),
 * s = string
 
