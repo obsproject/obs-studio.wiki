@@ -31,11 +31,12 @@ Currently it seems that *only* RDNA2 (RX 6000+) has access to B-Frames.
 More b-frames is more difficult to encode, and more is not necessarily better, so try 1 or 2 first.
 
 ### Pre Analysis
-This option is disabled by default, and it has some impact on GPU performance. If you're running games + obs, please be aware that in game performance will take an additional hit if this is enabled. It may also disable "Rate Control Pre-Analysis" and "VBAQ" according to the AMF documentation.
+This option is disabled by default, and it has some impact on GPU performance. If you're running games + obs, please be aware that in game performance will take an additional hit if this is enabled. It disables "VBAQ"; the PAQ component of pre-analysis is supposed to  provide a similar benefit.
 
-It essentially works a bit like pseudo two-pass for a short number of frames, and will analyze the incoming video frames to try to make better decisions.
+It essentially works a bit like pseudo two-pass for a short number of frames, and will analyze the incoming video frames to try to make better decisions. Pre-analysis provides scene change detection (so key/intra frames are inserted as needed), offers general improvements of quantization decisions on image (if PAQ is enabled) and motion (if high-motion quality boost is enabled).
 
-Ref: [AMF PreAnalysis Doc](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_PreAnalysis_API.pdf)
+Ref:
+* [AMF PreAnalysis Doc](https://github.com/GPUOpen-LibrariesAndSDKs/AMF/blob/master/amf/doc/AMF_Video_PreAnalysis_API.md)
 
 ### Other
 VBAQ (Variance Based Adaptive Quantization). Set using `EnableVBAQ=true/false`.
