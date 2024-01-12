@@ -36,12 +36,12 @@ Parameter | Options | Default | Explanation
 **MaxQP** | i | 51 | 
 
 ### B-Frames
-**B-Frames and its features currently require RDNA2 (RX 6000 and higher). Seems to currently cause some issues, try 1 or 2. Only works on H.264.**
+**B-Frames and its features currently require RDNA2 (RX 6000 and higher). Seems to currently cause some issues, try `BPicturesPattern` set to 1 or 2. Only H.264 has B-frame support.**
 Parameter | Options | Default | Explanation
 -- | -- | -- | --
-**MaxConsecutiveBPictures** | i | 3 (if supported) | Max consecutive b-frames
-**BPicturesPattern** | i | 0 | Sets the number of consecutive b-frames. 0=off.
-**AdaptiveMiniGOP** | b | False | Variable amount of b-frames. **Note: Might require Pre-Analysis.**
+**MaxConsecutiveBPictures** | I (0-3) | 3 (if supported) | Max consecutive b-frames. Is overridden by `BPicturesPattern=0`.
+**BPicturesPattern** | i (0-3) | 0 | Sets the number of consecutive b-frames per GOP (area between two i-frames). 0=off.
+**AdaptiveMiniGOP** | b | False | Variable amount of b-frames between p-frames. **Note: Might require Pre-Analysis, or at least works better with it.**
 **BReferenceEnable** | b | True | Enable/Disable the use of b-frames as reference frames.
 
 ### Psy
