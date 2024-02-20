@@ -63,17 +63,42 @@ Available CMake configuration variables can be found in the [CMake build system 
 
     * OBS Qt6 dependencies (UI):
     ```
-    sudo apt install qt6-base-dev qt6-base-private-dev libqt6svg6-dev qt6-wayland qt6-image-formats-plugins
+    sudo apt install \
+           qt6-base-dev \
+           qt6-base-private-dev \
+           libqt6svg6-dev \
+           qt6-wayland \
+           qt6-image-formats-plugins
     ```
 
     * If Qt6 is not available:
     ```
-    sudo apt install qtbase5-dev qtbase5-private-dev libqt5svg5-dev qtwayland5
+    sudo apt install \
+           qtbase5-dev \
+           qtbase5-private-dev \
+           libqt5svg5-dev \
+           qtwayland5
     ```
 
     * Plugin dependencies:
     ```
-    sudo apt install libasound2-dev libfdk-aac-dev libfontconfig-dev libfreetype6-dev libjack-jackd2-dev libpulse-dev libsndio-dev libspeexdsp-dev libudev-dev libv4l-dev libva-dev libvlc-dev libvpl-dev libdrm-dev nlohmann-json3-dev libwebsocketpp-dev libasio-dev
+    sudo apt install
+           libasound2-dev \
+           libfdk-aac-dev \
+           libfontconfig-dev \
+           libfreetype6-dev \
+           libjack-jackd2-dev \
+           libpulse-dev libsndio-dev \
+           libspeexdsp-dev \
+           libudev-dev \
+           libv4l-dev \
+           libva-dev \
+           libvlc-dev \
+           libvpl-dev \
+           libdrm-dev \
+           nlohmann-json3-dev \
+           libwebsocketpp-dev \
+           libasio-dev
     ```
 
 #### 3. Set up the build project
