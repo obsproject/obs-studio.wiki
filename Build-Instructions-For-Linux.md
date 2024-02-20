@@ -190,11 +190,11 @@ Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or ca
           pipewire-devel \
           pulseaudio-libs-devel \
           python3-devel \
-          qt5-qtbase-devel \
-          qt5-qtbase-private-devel \
-          qt5-qtsvg-devel \
-          qt5-qtwayland-devel \
-          qt5-qtx11extras-devel \
+          qt6-qtbase-devel \
+          qt6-qtbase-private-devel \
+          qt6-qtsvg-devel \
+          qt6-qtwayland-devel \
+          qt6-qtx11extras-devel \
           speexdsp-devel \
           swig \
           systemd-devel \
@@ -293,6 +293,7 @@ sudo dnf install \
           qt6-qtsvg-devel \
           qt6-qtwayland-devel \
           speexdsp-devel \
+          srt-devel \
           swig \
           systemd-devel \
           vlc-devel \
