@@ -30,11 +30,11 @@ Alternatively the project can also be built on the command line:
 
 1. Change into the generated build directory (`build_macos`)
 2. Run `xcodebuild`:
-```
-xcodebuild
-  -configuration <Debug|Release|RelWithDebInfo|MinSizeRel>
-  -scheme obs-studio
-  -parallelizeTargets
+```zsh
+xcodebuild                                                 \
+  -configuration <Debug|Release|RelWithDebInfo|MinSizeRel> \
+  -scheme obs-studio                                       \
+  -parallelizeTargets                                      \
   -destination "generic/platform=macOS,name=Any Mac"
 ```
 3. Run the app via `open UI/<Debug|Release|RelWithDebInfo|MinSizeRel>/OBS.app`
