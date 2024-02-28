@@ -82,7 +82,7 @@ Available CMake configuration variables can be found in the [CMake build system 
 
     * Plugin dependencies:
     ```
-    sudo apt install
+    sudo apt install \
            libasound2-dev \
            libfdk-aac-dev \
            libfontconfig-dev \
