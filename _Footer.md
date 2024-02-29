@@ -1,1 +1,1 @@
-[mrhardcoks playground](https://www.eplay.com/mrhardcok)[obsproject.com](https://obsproject.com)
+[obsproject.com](https://obsproject.com)
