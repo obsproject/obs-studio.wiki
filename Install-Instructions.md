@@ -93,8 +93,7 @@ Please see the build instructions for:
     sudo pacman -S v4l2loopback-dkms
     ```
 
-* **Warning:** for Arch Linux-based/Manjaro:
-Arch based distributions do not respect all `OBS-Studio` Prerequisites for running in the `wayland` Desktop Environment. This can result in random crashes, and/or OBS-Studio not working entirely. If you are installing OBS-Studio on `*Arch` using `wayland`, please ensure you install the `qt6-wayland` Prerequisite.
+* **Warning:** for Arch Linux-based/Manjaro users: Arch based distributions do not respect all `OBS-Studio` Prerequisites for running in the `wayland` Desktop Environment. This can result in random crashes, and/or OBS-Studio not working entirely. If you are installing OBS-Studio on `*Arch` using `wayland`, please ensure you install the `qt6-wayland` Prerequisite.
 
     ```bash
     sudo pacman -S qt6-wayland
