@@ -55,6 +55,12 @@ Most of those packages also replace `vlc` with `vlc-luajit` to provide VLC sourc
   sudo pacman -S obs-studio
   ```
 
+* **Warning for:** Arch based distributions do not respect all `OBS-Studio` Prerequisites for running in the `wayland` Desktop Environment. This can result in random crashes, and/or OBS-Studio not working entirely. If you are installing OBS-Studio on `*Arch` using `wayland`, please ensure you install the `qt6-wayland` Prerequisite.
+
+    ```bash
+    sudo pacman -S qt6-wayland
+    ```
+
 ## Debian
 
 Debian 9.0 "Stretch" or newer is required.  
