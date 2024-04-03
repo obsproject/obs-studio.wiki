@@ -32,7 +32,9 @@ Alternatively the project can also be built on the command line:
 
 1. Make sure the current directory is set to the `obs-studio` source code directory (if you continued from "Configuring Build Project" above, you are already there)
 2. Run `cmake --build --preset windows-x64`
-3. Run the app via `./build_x64/rundir/<Debug|Release|RelWithDebInfo|MinSizeRel>/bin/64bit/obs64.exe`
+3. Run the app by navigating to `.\build_x64\rundir\<Debug|Release|RelWithDebInfo|MinSizeRel>\bin\64bit`, either on command line or in File Explorer, and run `obs64.exe`.
+
+While it is possible to do so, we generally do not recommend running OBS from command line.
 
 ## Custom Build Options
 
