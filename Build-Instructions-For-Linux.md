@@ -8,24 +8,7 @@ Debian-based Linux distributions and FreeBSD can use automatic build scripts sup
 
 # Debian-based build directions
 
-## Option A: Automatic Debian builds
-
-Automatic Debian builds allow building OBS with minimal input and setup - necessary dependencies are installed automatically, build flags use a sane default and the generated OBS build uses the application's full feature set.
-
-### Prerequisites
-
-* Debian Bullseye / Bookworm
-* Git
-
-### Build procedure
-
-* Clone the repository including **submodules**:
-
-    `git clone --recursive https://github.com/obsproject/obs-studio.git`
-
-## Option B: Custom Debian builds
-
-Custom Debian builds allow full customization of the desired build configuration but also require manual setup and preparation.  
+The build procedure described here allows full customization of the desired build configuration but also require manual setup and preparation.  
 Available CMake configuration variables can be found in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake).
 
 ### Prerequisites
