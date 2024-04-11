@@ -17,7 +17,7 @@ Available CMake configuration variables can be found in the [CMake build system 
 * Ninja
 * *Optional:* Ccache to improve compilation speeds on consecutive builds
 * For browser source and browser panel support, the pre-built CEF framework is needed:
-  * Chromium Embedded Framework (CEF) [x86_64](https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz) - This is handled automatically with the Linux dependencies script.
+  * Chromium Embedded Framework (CEF) [x86_64](https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz)
 * Several additional dependencies (see step 2 below)
 
 ### Build procedure
