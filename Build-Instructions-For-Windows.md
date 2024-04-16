@@ -1,4 +1,4 @@
-**NOTE:** Since July 2023, `obs-studio` uses an updated build system on Windows that automates most steps required in old build systems. Build instructions for the legacy build system for OBS Studio 28.0 to 29.1 are retained at [Legacy Build Instructions For Windows](https://github.com/obsproject/obs-studio/wiki/Legacy-Build-Instructions-For-Windows/).
+**NOTE:** Since July 2023, `obs-studio` uses an updated build system on Windows that automates most steps required in old build systems. Build instructions for the legacy build system for OBS Studio 28.0 to 29.1 are retained at [Legacy Build Instructions For Windows](https://github.com/obsproject/obs-studio/wiki/Legacy-Build-Instructions-For-Windows).
 
 ## Prerequisites
 * Windows 10 1909+ (or Windows 11)
