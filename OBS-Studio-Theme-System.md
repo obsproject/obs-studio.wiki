@@ -25,7 +25,7 @@ The result of these additions is three new file types which are combined and pro
 
 - **O**BS **B**ase **T**heme (.obt)
 - **O**BS **V**ariant **T**heme (.ovt)
-- **O**BS **H**igh-ontrast **A**djustment (.oha)
+- **O**BS **H**igh-Contrast **A**djustment (.oha)
 
 A **Base Theme** defines the core aspects of a theme. Most if not all of a given appearance for the app should be contained within this file.
 
