@@ -17,7 +17,7 @@ The result of this is a style sheet file with the extension .qss. The appearance
 
 As of version 30.2, OBS Studio expands upon these style sheets with additional functionality in order to streamline our theme work and allow for easier customization by users. 
 
-Theme files will largely remain QSS, but have custom sections for OBS-specific data. They may contain variables that need to be subsituted with values, and as such are not directly loadable as QSS files. All themes in this new system must make use of the Qt search path prefix (theme:) to identify external assets (images, SVGs, etc.).
+Theme files will largely remain QSS, but have custom sections for OBS-specific data. They may contain variables that need to be subsituted with values, and as such are not directly loadable as QSS files. All themes in this new system must make use of the Qt search path prefix (`theme:`) to identify external assets (images, SVGs, etc.).
 
 # Theme Files
 
@@ -29,7 +29,19 @@ The result of these additions is three new file types which are combined and pro
 
 A **Base Theme** defines the core aspects of a theme. Most if not all of a given appearance for the app should be contained within this file.
 
-A **Variant Theme** contains modifications or additions to a base theme. Any variables declared in a variant theme will override those in the base theme. The style sheet rules of the variant theme will then be **appended** to the end of the base theme. Similar to CSS the rules of both files will be applied, with specificity being the final arbiter. Variant themes must ensure their rules at least match the specificity of any base theme rules they wish to change as well as unset any values they may want removed.
+A **Variant Theme** contains modifications or additions to a base theme. Any variables declared in a variant theme will override those in the base theme. The style sheet rules of the variant theme will then be **appended** to the end of the base theme. Similar to CSS the rules of both files will be applied, with specificity being the final arbiter. Variant themes must ensure their rules at least match the specificity of any base theme rules they wish to change as well as unset any values they may want removed. Note that a variant theme can also extend another variant theme as long as the top level theme in the dependency chain is a base theme.
+
+## File Locations
+
+New theme files and assets should be stored in the user configuration theme data folder rather than OBS's install directory. This applies both to new base themes as well as variants for existing themes.
+
+The mandatory `theme:` search path prefix for external assets searches both the OBS install directory and user configuration directory. This makes it possible to reuse assets that ship with core OBS without having to copy them or require theme files to be put into the OBS installation directory. For example, `url(theme:Dark/unassigned.svg)` will first look for the file in OBS's core files, then in the user theme data folder.
+
+Default user theme folder locations:
+
+- **Windows:** `%APPDATA%\obs-studio\themes`
+- **macOS:** `~/Library/Application Support/obs-studio/themes`
+- **Linux:** `${XDG_CONFIG_HOME}/obs-studio/themes`
 
 # OBS Theme Data
 
@@ -165,3 +177,13 @@ The addition of variables and this theme inheritance system significantly improv
 This also streamlines the ability for users to create their own themes or color variants. In many cases, themes only modify a few colors but they have to maintain an entire copy of the original OBS theme QSS. This is especially problematic when an update makes large changes to an aspect of the UI or introduces entirely new widgets, as a user's custom theme will be missing those new style rules entirely and can often break.
 
 In the future we also intend to allow themes and variants to mark variables as customizable. This will expose those values in the Appearance tab and allow users to customize aspects of the theme like colors, padding, and font size directly in the app.
+
+## Automatic Reload
+
+In order to simplify OBS theme development we added an "auto-reload" feature that will automatically apply changes made to the file(s) of the currently active theme.
+
+To enable this feature look for the `[Appearance]` section in the `global.ini` and add the following:
+```ini
+AutoReload = true
+```
+
