@@ -41,7 +41,7 @@ Default user theme folder locations:
 
 - **Windows:** `%APPDATA%\obs-studio\themes`
 - **macOS:** `~/Library/Application Support/obs-studio/themes`
-- **Linux:** `${XDG_CONFIG_HOME}/obs-studio/themes`
+- **Linux** (non-Flatpak)**:** `${XDG_CONFIG_HOME}/obs-studio/themes`
 
 # OBS Theme Data
 
