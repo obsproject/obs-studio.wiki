@@ -52,15 +52,6 @@ Available CMake configuration variables can be found in the [CMake build system 
            qt6-image-formats-plugins
     ```
 
-    * If Qt6 is not available:
-    ```
-    sudo apt install \
-           qtbase5-dev \
-           qtbase5-private-dev \
-           libqt5svg5-dev \
-           qtwayland5
-    ```
-
     * Plugin dependencies:
     ```
     sudo apt install \
@@ -86,8 +77,6 @@ Available CMake configuration variables can be found in the [CMake build system 
 
 1. Run CMake to generate a build environment
 
-- 1.1. To generate a Qt6 build (the default since OBS Studio version 28+)  
-This forces the use of Qt6 during CMake configuration as Qt5 is a default package in Debian Bullseye and Bookworm.
 ```
 cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
 	-DCEF_ROOT_DIR="../obs-build-dependencies/cef_binary_5060_linux_x86_64" \
@@ -95,19 +84,6 @@ cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
 	-DENABLE_AJA=0 \
         -DENABLE_WEBRTC=0 \
 	-DQT_VERSION=6 
-```
-
-
-- 1.2. If you need to generate a legacy Qt5 build:  
-This forces the use of Qt5 during CMake configuration to generate legacy builds. This can be used on Debian systems that may also have Qt6 installed when a legacy build is required.
-
-```
-cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
-	-DCEF_ROOT_DIR="../obs-build-dependencies/cef_binary_5060_linux_x86_64" \
-	-DENABLE_PIPEWIRE=OFF \
-	-DENABLE_AJA=0 \
-        -DENABLE_WEBRTC=0 \
-	-DQT_VERSION=5 
 ```
 
 **Optional Settings:**
