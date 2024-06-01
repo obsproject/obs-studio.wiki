@@ -94,6 +94,8 @@ cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
 
 **NOTE:** When building OBS with `LINUX_PORTABLE` disabled, OBS expects GNU-based install paths (e.g. `/usr/local/[bin,lib,share]`) and is built for a single architecture only. To create separate builds for 32-bit and 64-bit architectures, always enable portable builds.
 
+**NOTE:** On Ubuntu 22.04, librist-dev is not provided. Add `-DENABLE_NEW_MPEGTS_OUTPUT=OFF` to disable the feature that relies on it.
+
 #### 4. Build the project
 
 1. Run `cmake --build YOUR_BUILD_DIRECTORY` to build the entire OBS project
