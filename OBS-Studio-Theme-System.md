@@ -184,6 +184,6 @@ In order to simplify OBS theme development we added an "auto-reload" feature tha
 
 To enable this feature look for the `[Appearance]` section in the `global.ini` and add the following:
 ```ini
-AutoReload = true
+AutoReload=true
 ```
 
