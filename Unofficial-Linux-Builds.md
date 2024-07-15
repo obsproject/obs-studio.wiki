@@ -95,28 +95,36 @@ As of 2023-05-19 Debian 11 "Bullseye" provides 26.1.2.
    sudo dnf install obs-studio
    ```
 
-* The NVIDIA driver, the OBS x264 plugin, and the OBS VLC plugins are included in RPM Fusion.  If you do not have it configured (if you're not sure, then you probably don't have it), you can do so with the following command:
+* Additionally Fedora provides the Browser, VLC, vkcapture and WebKitGTK plugins in separate packages that you can install:
 
    ```bash
-   sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://download1.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+   sudo dnf install obs-studio-plugin-browser obs-studio-plugin-vlc-video obs-studio-plugin-vkcapture obs-studio-plugin-webkitgtk
    ```
 
-* For the OBS x264 and VLC plugins, you can install them with this command:
+* To install the x264 encoding plugin you need to enable the third-party RPM Fusion repository on your system:
 
-   ```bash
-   sudo dnf install obs-studio-plugin-x264 obs-studio-plugin-vlc-video
-   ```
+   * [Enable RPM Fusion on your system](https://rpmfusion.org/Configuration)
 
-* For NVIDIA Hardware accelerated encoding, make sure you have CUDA installed:
+   * Install x264 encoding plugin
 
-   ```bash
-   sudo dnf install xorg-x11-drv-nvidia-cuda
-   ```
+      ```bash
+      sudo dnf install obs-studio-plugin-x264
+      ```
 
-* If you have an older card, use this command instead:
-   ```bash
-   sudo dnf install xorg-x11-drv-nvidia-340xx-cuda
-   ```
+* Support for NVIDIA Hardware accelerated encoding is provided by RPM Fusion
+
+   * [Enable RPM Fusion on your system](https://rpmfusion.org/Configuration)
+
+   * For NVIDIA Hardware accelerated encoding, make sure you have CUDA installed:
+
+      ```bash
+      sudo dnf install xorg-x11-drv-nvidia-cuda
+      ```
+
+   * If you have an older card, use this command instead:
+      ```bash
+      sudo dnf install xorg-x11-drv-nvidia-340xx-cuda
+      ```
 
 ## Gentoo
 
