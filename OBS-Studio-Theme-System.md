@@ -13,6 +13,8 @@ The result of this is a style sheet file with the extension .qss. The appearance
 > [!IMPORTANT]  
 > QSS is very similar to CSS, but it is important to remember that it is **NOT** CSS. Not all features of CSS are available and some properties may behave slightly differently than expected. There are also properties unique to certain widgets that can be customized with QSS.
 
+[_Qt Style Sheets Reference_](https://doc.qt.io/qt-6/stylesheet-reference.html)
+
 # Composable Themes
 
 As of version 30.2, OBS Studio expands upon these style sheets with additional functionality in order to streamline our theme work and allow for easier customization by users. 
