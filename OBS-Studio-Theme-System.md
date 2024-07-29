@@ -172,6 +172,22 @@ In the variant style, the value of `--main_color` is changed to blue. An additio
 
 The final result when using the **Simple** theme in the **Blue** style will result in text in the app displaying in blue, with the exception of QLineEdit text which will be yellow. The red color of the base theme is overridden and not used.
 
+**Generated QSS**
+```css
+/* Simple.obt */
+/* main_color overridden in the ovt */
+QWidget {
+  color: blue;
+}
+
+/* Blue.ovt */
+/* Style rules in the variant are appended
+ * after the contents of the obt */
+QLineEdit {
+  color: yellow;
+}
+```
+
 # Theme Development 
 
 The addition of variables and this theme inheritance system significantly improves the workflow of adjusting the appearance of OBS Studio as we no longer have to maintain each of the individual theme style sheets. Instead we simply update the base theme and variants only have to apply their specific changes, rather than be a mostly duplicated QSS file. This also will make it easier for us to offer additional styles going forward.
