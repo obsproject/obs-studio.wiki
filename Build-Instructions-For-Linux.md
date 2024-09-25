@@ -137,7 +137,7 @@ Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or ca
 
 # Red Hat-based
 
-* Get RPM Fusion at http://rpmfusion.org/Configuration/ ([Nux Desktop](http://li.nux.ro/repos.html) is an alternative that may include better packages for RHEL/CentOS 7)
+* Get RPM Fusion at http://rpmfusion.org/Configuration/
 
 * Get the required packages:
 
@@ -224,7 +224,7 @@ Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or ca
 
 # Fedora
 
-* Add the RPM Fusion repo. This is required for some packages such as `vlc-devel` and `x264-devel`.
+* Add the RPM Fusion repo. This is required for `x264-devel`.
 
 ```
 sudo dnf install \
