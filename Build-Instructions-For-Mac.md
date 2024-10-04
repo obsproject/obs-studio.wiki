@@ -2,8 +2,8 @@
 
 ## Prerequisites
 * macOS 14.1 (minimum: macOS 13.5)
-* Xcode 15.1
-* CMake 3.27 (minimum: CMake 3.25)
+* Xcode 15.4
+* CMake 3.30 (minimum: CMake 3.28)
 * CCache 4.8 or newer (_Optional_)
 
 ## Configuring Build Project
