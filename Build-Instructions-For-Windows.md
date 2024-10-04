@@ -3,11 +3,11 @@
 ## Prerequisites
 * Windows 10 1909+ (or Windows 11)
 * Visual Studio 2022 (at least Community Edition)
-  * Windows 10 SDK (minimum 10.0.20348.0)
+  * Windows 10 SDK (minimum 10.0.22621.0)
   * C++ ATL for latest v143 build tools (x86 & x64)
   * MSVC v143 - VS 2022 C++ x64/x86 build tools (Latest)
 * Git for Windows
-* CMake 3.24 or newer
+* CMake 3.28 or newer
 
 ## Configure Build Project
 
