@@ -17,12 +17,13 @@ Strings may contain words on a technical level. Do not suggest a translation if 
 * [Register an account](https://accounts.crowdin.com/register).
 * Go to the [project page](https://crowdin.com/project/obs-studio).
 * Find the language you want to contribute to.
-  * Contact [Vainock](https://crowdin.com/messages/create/15326052/51028) if your language is not available or you have other questions.
 * Open one of the strings files and look at the strings that can be translated or have already been translated.
 * If you see something that has not been translated yet, suggest a translation!
 * If you see something that has been translated well, vote it up!
 * If you see something that has been translated poorly, vote it down and make a new suggestion!
 
+
+Contact [Vainock](https://crowdin.com/messages/create/15326052/51028) in case of need.
 Crowdin's Knowledge Base provides information on [getting started](https://support.crowdin.com/for-volunteer-translators/#explore-your-workspace).
 
 Changes you make on Crowdin will be included in the next major release.
