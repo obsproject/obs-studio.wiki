@@ -4,7 +4,7 @@ Automatic FreeBSD builds allow building OBS with minimal input and setup - neces
 
 ## Prerequisites
 
-* FreeBSD 13
+* FreeBSD 13 or later
 * Git
 * Pkg
 
