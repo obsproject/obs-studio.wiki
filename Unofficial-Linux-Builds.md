@@ -126,6 +126,16 @@ As of 2023-05-19 Debian 11 "Bullseye" provides 26.1.2.
       sudo dnf install xorg-x11-drv-nvidia-340xx-cuda
       ```
 
+* Support for AMD Hardware accelerated H.264 and H.265 encoding is provided by RPM Fusion as well (AV1 is available without it):
+
+   * [Enable RPM Fusion on your system](https://rpmfusion.org/Configuration)
+
+   * Swap the Fedora Mesa package for the RPM Fusion package:
+      ```bash
+      sudo dnf swap mesa-va-drivers mesa-va-drivers-freeworld
+      ```
+
+
 ## Gentoo
 
 Command-line: can be installed using portage by the following command:
