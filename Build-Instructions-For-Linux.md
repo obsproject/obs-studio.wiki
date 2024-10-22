@@ -282,7 +282,7 @@ sudo dnf install \
           srt-devel \
           swig \
           systemd-devel \
-          uthash-devel
+          uthash-devel \
           vlc-devel \
           wayland-devel \
           websocketpp-devel \
