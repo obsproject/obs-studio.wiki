@@ -267,6 +267,7 @@ sudo dnf install \
           luajit-devel \
           make \
           mbedtls-devel \
+          nv-codec-headers \
           oneVPL-devel \
           pciutils-devel \
           pipewire-devel \
@@ -276,10 +277,12 @@ sudo dnf install \
           qt6-qtbase-private-devel \
           qt6-qtsvg-devel \
           qt6-qtwayland-devel \
+          rnnoise-devel
           speexdsp-devel \
           srt-devel \
           swig \
           systemd-devel \
+          uthash-devel
           vlc-devel \
           wayland-devel \
           websocketpp-devel \
