@@ -277,7 +277,7 @@ sudo dnf install \
           qt6-qtbase-private-devel \
           qt6-qtsvg-devel \
           qt6-qtwayland-devel \
-          rnnoise-devel
+          rnnoise-devel \
           speexdsp-devel \
           srt-devel \
           swig \
