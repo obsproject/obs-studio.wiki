@@ -17,7 +17,7 @@ Available CMake configuration variables can be found in the [CMake build system 
 * Ninja
 * *Optional:* Ccache to improve compilation speeds on consecutive builds
 * For browser source and browser panel support, the pre-built CEF framework is needed:
-  * Chromium Embedded Framework (CEF) [x86_64](https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz)
+  * Chromium Embedded Framework (CEF) [x86_64](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz)
 * Several additional dependencies (see step 2 below)
 
 ### Build procedure
@@ -79,7 +79,7 @@ Available CMake configuration variables can be found in the [CMake build system 
 
 ```
 cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
-	-DCEF_ROOT_DIR="../obs-build-dependencies/cef_binary_5060_linux_x86_64" \
+	-DCEF_ROOT_DIR="../obs-build-dependencies/cef_binary_6533_linux_x86_64" \
 	-DENABLE_PIPEWIRE=OFF \
 	-DENABLE_AJA=0 \
         -DENABLE_WEBRTC=0 \
@@ -195,12 +195,12 @@ Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or ca
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
-      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
+      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
-      cmake -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_5060_linux_x86_64" -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
+      cmake -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
       make -j4
       sudo make install
       echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/local.conf -a
@@ -294,12 +294,12 @@ sudo dnf install \
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
-      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
+      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
-      cmake -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_5060_linux_x86_64" -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DENABLE_WEBRTC=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
+      cmake -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DENABLE_WEBRTC=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
       make -j$(nproc)
       sudo make install
       echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/local.conf -a
@@ -355,12 +355,12 @@ sudo dnf install \
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
-      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
+      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
-      cmake -DCMAKE_INSTALL_PREFIX=/usr -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_5060_linux_x86_64" -DENABLE_AJA=OFF ..
+      cmake -DCMAKE_INSTALL_PREFIX=/usr -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF ..
       make -j4
       sudo make install
       ```
@@ -385,12 +385,12 @@ sudo dnf install \
   * If building with browser source:
 
       ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_5060_linux_x86_64_v3.tar.xz
-      tar -xf ./cef_binary_5060_linux_x86_64_v3.tar.xz
+      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
+      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
       git clone --recursive https://github.com/obsproject/obs-studio.git
       cd obs-studio
       mkdir build && cd build
-      cmake -DENABLE_RELOCATABLE=ON -DENABLE_PORTABLE_CONFIG=ON -DCMAKE_INSTALL_PREFIX="${HOME}/obs-studio-portable" -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_5060_linux_x86_64" -DENABLE_AJA=OFF ..
+      cmake -DENABLE_RELOCATABLE=ON -DENABLE_PORTABLE_CONFIG=ON -DCMAKE_INSTALL_PREFIX="${HOME}/obs-studio-portable" -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF ..
       make -j4 && make install
       ```
 
