@@ -334,8 +334,6 @@ sudo dnf install \
                 libjansson-devel \
                 libpulse-devel \
                 libspeexdsp-devel \
-                libqt5-qtbase-devel \
-                libqt5-qtx11extras-devel \
                 libudev-devel \
                 libv4l-devel \
                 libXcomposite-devel \
@@ -343,6 +341,8 @@ sudo dnf install \
                 libXrandr-devel \
                 luajit-devel \
                 mbedtls \
+                qt6-qtbase-dev \
+                qt6-qtbase-private-dev \
                 swig \
                 python3-devel \
                 libxss-dev
