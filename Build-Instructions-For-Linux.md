@@ -82,8 +82,7 @@ cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
 	-DCEF_ROOT_DIR="../obs-build-dependencies/cef_binary_6533_linux_x86_64" \
 	-DENABLE_PIPEWIRE=OFF \
 	-DENABLE_AJA=0 \
-        -DENABLE_WEBRTC=0 \
-	-DQT_VERSION=6 
+        -DENABLE_WEBRTC=0
 ```
 
 **Optional Settings:**
