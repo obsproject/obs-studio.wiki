@@ -47,7 +47,7 @@ Available CMake configuration variables can be found in the [CMake build system 
     sudo apt install \
            qt6-base-dev \
            qt6-base-private-dev \
-           libqt6svg6-dev \
+           qt6-svg-dev \
            qt6-wayland \
            qt6-image-formats-plugins
     ```
