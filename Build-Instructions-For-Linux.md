@@ -177,7 +177,6 @@ Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or ca
           qt6-qtbase-private-devel \
           qt6-qtsvg-devel \
           qt6-qtwayland-devel \
-          qt6-qtx11extras-devel \
           speexdsp-devel \
           swig \
           systemd-devel \
