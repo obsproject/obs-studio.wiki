@@ -33,6 +33,11 @@ A **Base Theme** defines the core aspects of a theme. Most if not all of a given
 
 A **Variant Theme** contains modifications or additions to a base theme. Any variables declared in a variant theme will override those in the base theme. The style sheet rules of the variant theme will then be **appended** to the end of the base theme. Similar to CSS the rules of both files will be applied, with specificity being the final arbiter. Variant themes must ensure their rules at least match the specificity of any base theme rules they wish to change as well as unset any values they may want removed. Note that a variant theme can also extend another variant theme as long as the top level theme in the dependency chain is a base theme.
 
+> [!WARNING]  
+> Yami contains many core definitions for the appearance of widgets throughout the app.
+>
+> If you are developing custom themes it is **highly recommended** that you use Yami as a Base Theme and apply your changes in a Variant Theme. If you create your own Base Theme, you are opting out of the OBS appearance for all widgets and will be responsible for keeping your base theme up to date with every new release!
+
 ## File Locations
 
 New theme files and assets should be stored in the user configuration theme data folder rather than OBS's install directory. This applies both to new base themes as well as variants for existing themes.
