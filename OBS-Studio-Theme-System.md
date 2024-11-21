@@ -29,14 +29,16 @@ The result of these additions is three new file types which are combined and pro
 - **O**BS **V**ariant **T**heme (.ovt)
 - **O**BS **H**igh-Contrast **A**djustment (.oha)
 
-A **Base Theme** defines the core aspects of a theme. Most if not all of a given appearance for the app should be contained within this file.
-
-A **Variant Theme** contains modifications or additions to a base theme. Any variables declared in a variant theme will override those in the base theme. The style sheet rules of the variant theme will then be **appended** to the end of the base theme. Similar to CSS the rules of both files will be applied, with specificity being the final arbiter. Variant themes must ensure their rules at least match the specificity of any base theme rules they wish to change as well as unset any values they may want removed. Note that a variant theme can also extend another variant theme as long as the top level theme in the dependency chain is a base theme.
+A **Base Theme** defines the core aspects of a theme. Most if not all of a given appearance for the app should be contained within this file. The appearance of all widgets needs to be defined in this file or Qt will fallback to it's default appearance for widgets, which may not be as desired and will vary by operating system.
 
 > [!WARNING]  
 > Yami contains many core definitions for the appearance of widgets throughout the app.
 >
 > If you are developing custom themes it is **highly recommended** that you use Yami as a Base Theme and apply your changes in a Variant Theme. If you create your own Base Theme, you are opting out of the OBS appearance for all widgets and will be responsible for keeping your base theme up to date with every new release!
+>
+> Do **NOT** copy Yami into a new base theme only to make minor changes or adjustments. Your theme is likely to break with new releases of OBS!
+
+A **Variant Theme** contains modifications or additions to a base theme. Any variables declared in a variant theme will override those in the base theme. The style sheet rules of the variant theme will then be **appended** to the end of the base theme. Similar to CSS the rules of both files will be applied, with specificity being the final arbiter. Variant themes must ensure their rules at least match the specificity of any base theme rules they wish to change as well as unset any values they may want removed. Note that a variant theme can also extend another variant theme as long as the top level theme in the dependency chain is a base theme.
 
 ## File Locations
 
