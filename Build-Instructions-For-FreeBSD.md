@@ -1,37 +1,3 @@
-<!-- the script referenced here is no longer available as of fb4d65875e27ed58ce545875b2591c46fc324d12
-# Option A: Automatic FreeBSD builds
-
-Automatic FreeBSD builds allow building OBS with minimal input and setup - necessary dependencies are installed automatically, build flags use a sane default and the generated OBS build uses the application's full feature set.
-
-## Prerequisites
-
-* FreeBSD 13 or later
-* Git
-* Pkg
-
-## Build procedure
-
-* Clone the repository including **submodules**:
-
-    `git clone --recursive https://github.com/obsproject/obs-studio.git`
-
-* To do a **fully automated** build, open Terminal, switch to the checkout directory then run one of the following commands:
-
-```
-    # Download and set up dependencies, then build OBS for local host 
-    # architecture with common feature set
-    CI/build-freebsd.sh
-
-    # Skip download and setup of dendencies
-    CI/build-freebsd.sh --skip-dependency-checks
-
-    # Show all available options
-    CI/build-freebsd.sh --help
-
-    # Use `my_build_dir` prefix as build directory
-    CI/build-freebsd.sh --build-dir my_build_dir
-```
--->
 # Option B: Custom FreeBSD builds
 
 Custom FreeBSD builds allow full customization of the desired build configuration but also require manual setup and preparation. Available CMake configuration variables can be found in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake).
