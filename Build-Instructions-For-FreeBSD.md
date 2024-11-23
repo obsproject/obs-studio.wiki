@@ -51,7 +51,8 @@ OBS Studio's CMake options allow customization of the desired build configuratio
 
 ```
 cmake -S . -B <YOUR_BUILD_DIRECTORY> -G Ninja \
-    -DLINUX_PORTABLE=ON \
+    -DENABLE_RELOCATABLE=ON \
+    -DENABLE_PORTABLE_CONFIG=ON \
     -DENABLE_PIPEWIRE=OFF
 ```
 
@@ -59,7 +60,7 @@ cmake -S . -B <YOUR_BUILD_DIRECTORY> -G Ninja \
 
 2. To change the build type, pass either `Debug`, `Release`, `RelWithDebInfo`, or `MinSizeRel` as `-DCMAKE_BUILD_TYPE`
 
-**NOTE:** When building OBS with `LINUX_PORTABLE` disabled, OBS expects GNU-based install paths (e.g. `/usr/local/[bin,lib,share]`) and is built for a single architecture only. To create separate builds for 32-bit and 64-bit architectures, always enable portable builds.
+**NOTE:** When building OBS with `ENABLE_RELOCATABLE` disabled, OBS expects GNU-based install paths (e.g. `/usr/local/[bin,lib,share]`) and is built for a single architecture only. To create separate builds for 32-bit and 64-bit architectures, always enable portable builds.
 
 ### 4. Build the project
 
