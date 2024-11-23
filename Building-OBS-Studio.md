@@ -51,7 +51,6 @@ Due to OBS' modular structure, some build configuration settings are available g
 |-----------|-------------|---------|-----|
 | ENABLE_UI | Enable building with UI (main OBS application) | `ON` | All |
 | ENABLE_SCRIPTING | Enable scripting functionality (Lua and/or Python) | `ON` | All |
-| USE_LIBCXX | Use libc++ instead of libstdc++ | `ON` | macOS |
 | ENABLE_RELOCATABLE | Use a portable directory structure for OBS installation | `OFF` | Linux |
 | ENABLE_PORTABLE_CONFIG | Enable support for portable config file location | `OFF` | All |
 | OBS_VERSION_OVERRIDE | Specify OBS version for configured build | Most recent Git tag | All |
