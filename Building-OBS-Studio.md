@@ -103,20 +103,6 @@ Due to OBS' modular structure, some build configuration settings are available g
 | ENABLE_VLC | Enable support for VLC-based sources | `ON` | All |
 | ENABLE_IVCAM | Enable support for Realsense camera | `OFF` | Windows |
 
-## Windows-Specific Options
-
-For improved support with legacy build setups, OBS will detect and "upgrade" the following older environment variables and cache variables:
-
-| Variable  | Description | Example | Replacement |
-|-----------|-------------|---------|-------------|
-| DepsPath | Set path to downloaded prebuilt dependencies | `C:\Dev\dependencies2019\win64` | `CMAKE_PREFIX_PATH` |
-| DepsPath32 | Set path to downloaded prebuilt 32-bit dependencies | `C:\Dev\dependencies2019\win32` | `CMAKE_PREFIX_PATH` |
-| DepsPath64 | Set path to downloaded prebuilt 64-bit dependencies | `C:\Dev\dependencies2019\win64` | `CMAKE_PREFIX_PATH` |
-| QTDIR | Set path to Qt installation | `C:\Dev\Qt_5.15.2\msvc2019_64` | `CMAKE_PREFIX_PATH` |
-| QTDIR32 | Set path to 32-bit Qt installation | `C:\Dev\Qt_5.15.2\msvc2019` | `CMAKE_PREFIX_PATH` |
-| QTDIR64 | Set path to 64-bit Qt installation | `C:\Dev\Qt_5.15.2\msvc2019_64` | `CMAKE_PREFIX_PATH` |
-| VlcPath | Set path to VLC installation | `C:\Dev\vlc-3.0.0-git` | `VLC_Path` |
-
 ## General CMake guidance
 
 All these commands implicitly expect to be run from within the OBS source code directory checked out via `git` including all submodules (check the [Installing and Building]() page for more details):
