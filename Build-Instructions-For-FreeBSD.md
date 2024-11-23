@@ -27,7 +27,7 @@ OBS Studio's CMake options allow customization of the desired build configuratio
 * Alternatively the required dependencies can be installed using `pkg`:
     * Build system dependencies
     ```
-    sudo pkg install cmake ninja pkgconf curl ccache
+    sudo pkg install cmake ninja binutils pkgconf curl ccache
     ```
 
     * OBS dependencies (core):
@@ -37,7 +37,7 @@ OBS Studio's CMake options allow customization of the desired build configuratio
 
     * OBS dependencies (UI):
     ```
-    sudo pkg install qt5-buildtools qt5-qmake qt5-imageformats qt5-core qt5-gui qt5-svg qt5-widgets qt5-xml
+    sudo pkg install qt6-base qt6-imageformats qt6-svg
     ```
 
     * Plugin dependencies:
