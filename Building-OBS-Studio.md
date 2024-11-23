@@ -27,6 +27,10 @@ While these build options are detected and set automatically by CMake, they can 
 
 This article explains some intricacies of OBS' CMake build system structure and the available options to change its behavior.
 
+## CMake Presets
+
+Instead of defining CMake options when invoking CMake, it is recommended to create a [CMake Preset](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html) that defines the options. Custom presets can be defined in CMakeUserPresets.json. Officially defined presets are located in CMakePresets.json.
+
 ## OBS CMake Build System
 
 OBS requires at least CMake v3.28 or newer due to many quality-of-life changes introduced in this version. On Windows and macOS the most current CMake version (as of writing v3.31) is preferred, even if the current feature level is capped to v3.30.
