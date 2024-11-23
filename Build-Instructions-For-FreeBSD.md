@@ -1,16 +1,16 @@
-# Option B: Custom FreeBSD builds
+# Custom FreeBSD builds
 
-Custom FreeBSD builds allow full customization of the desired build configuration but also require manual setup and preparation. Available CMake configuration variables can be found in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake).
+OBS Studio's CMake options allow customization of the desired build configuration but also require manual setup and preparation. Available CMake configuration variables can be found in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake). The recommended action is to create a [CMake Preset](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html) for each build configuration.
 
 **NOTE:** FreeBSD is not officially supported by the OBS team and is provided as-is.
 
 ## Prerequisites
 
 * FreeBSD 13 or newer
-* CMake 3.16 or newer
+* CMake 3.28 or newer
 * Git
 * Ninja
-* *Optional:* CCache to improve compilation speeds on consecutive builds
+* *Optional:* Ccache to improve compilation speeds on consecutive builds
 * Several additional dependencies (see step 2 below)
 
 ## Build Procedure
@@ -24,11 +24,7 @@ Custom FreeBSD builds allow full customization of the desired build configuratio
 
 ### 2. Get the dependencies
 
-* To download and set up most preconditions mentioned above, you can also run the script `CI/freebsd/01_install_dependencies.sh` from the checkout directory (run it with the `--help` switch to see all available options). 
-
-**NOTE:** The directory where the script will download and setup the dependencies in cannot be changed.
-
-* Alternatively the required dependencies can be installed using `apt`:
+* Alternatively the required dependencies can be installed using `pkg`:
     * Build system dependencies
     ```
     sudo pkg install cmake ninja pkgconf curl ccache
