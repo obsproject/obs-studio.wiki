@@ -91,7 +91,7 @@ cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
 3. To disable browser source support (e.g. for 32-bit builds) set `-DENABLE_BROWSER` to `OFF`
 4. To change the build type, pass either `Debug`, `Release`, `RelWithDebInfo`, or `MinSizeRel` as `-DCMAKE_BUILD_TYPE`
 
-**NOTE:** When building OBS with `LINUX_PORTABLE` disabled, OBS expects GNU-based install paths (e.g. `/usr/local/[bin,lib,share]`) and is built for a single architecture only. To create separate builds for 32-bit and 64-bit architectures, always enable portable builds.
+**NOTE:** When building OBS with `ENABLE_RELOCATABLE` disabled, OBS expects GNU-based install paths (e.g. `/usr/local/[bin,lib,share]`) and is built for a single architecture only. To create separate builds for 32-bit and 64-bit architectures, always enable portable builds.
 
 **NOTE:** On Ubuntu 22.04, librist-dev is not provided. Add `-DENABLE_NEW_MPEGTS_OUTPUT=OFF` to disable the feature that relies on it.
 
