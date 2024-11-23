@@ -17,7 +17,7 @@ Please note that any install directions/packages for Linux/FreeBSD distributions
 
 We suggest having a current version of Git and CMake installed on the build system. **macOS and Linux** systems also require the _Ninja build system_ to be installed, _CCache_ can be installed to speed up consecutive builds as well and is supported by the build system.
 
-The repository has build scripts for Windows, macOS and Linux available (written for Powershell and Bash respectively) that can set up build tools and dependencies for the developer as well as building and packaging OBS. Check out the OS-dependent chapters below for more detail on available functionality.
+OBS Studio's CMake will automatically download prebuilt dependencies on Windows and macOS. Check out the OS-specific build instructions pages for more detail on available functionality.
 
 # CMake
 
