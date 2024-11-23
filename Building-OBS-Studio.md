@@ -54,7 +54,6 @@ Due to OBS' modular structure, some build configuration settings are available g
 | USE_LIBCXX | Use libc++ instead of libstdc++ | `ON` | macOS |
 | ENABLE_RELOCATABLE | Use a portable directory structure for OBS installation | `OFF` | Linux |
 | ENABLE_PORTABLE_CONFIG | Enable support for portable config file location | `OFF` | All |
-| USE_XDG | Utilize XDG base directory specification | `ON` | Linux | 
 | OBS_VERSION_OVERRIDE | Specify OBS version for configured build | Most recent Git tag | All |
 | OBS_BUILD_NUMBER | Continuous build number for configured build | Automatically incremented on local builds | All |
 | OBS_BUNDLE_CODESIGN_IDENTITY | Identity to use for code signing when building OBS application bundle | `-`  | macOS |
