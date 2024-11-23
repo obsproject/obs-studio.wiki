@@ -119,30 +119,6 @@ For improved support with legacy build setups, OBS will detect and "upgrade" the
 | QTDIR64 | Set path to 64-bit Qt installation | `C:\Dev\Qt_5.15.2\msvc2019_64` | `CMAKE_PREFIX_PATH` |
 | VlcPath | Set path to VLC installation | `C:\Dev\vlc-3.0.0-git` | `VLC_Path` |
 
-The following legacy option switches are supported for a grace period as well and are automatically upgraded as follows:
-
-| Variable  | Upgrade |
-|-----------|---------|
-| BROWSER_LEGACY | ENABLE_BROWSER_LEGACY |
-| BROWSER_PANEL_SUPPORT_ENABLED | ENABLE_BROWSER_PANELS |
-| BUILD_BROWSER | ENABLE_BROWSER |
-| BUILD_CA_ENCODER | ENABLE_COREAUDIO_ENCODER |
-| BUILD_VST | ENABLE_VST |
-| BROWSER_LEGACY | ENABLE_BROWSER_LEGACY |
-| CHECK_FOR_SERVICE_UPDATES | ENABLE_SERVICE_UPDATES |
-| DEBUG_FFMPEG_MUX | ENABLE_FFMPEG_MUX_DEBUG |
-| DISABLE_IVCAM | ENABLE_IVCAM |
-| DISABLE_PLUGINS | ENABLE_PLUGINS |
-| DISABLE_PYTHON | ENABLE_SCRIPTING_PYTHON |
-| DISABLE_LUA | ENABLE_SCRIPTING_LUA |
-| DISABLE_SPEEXDSP | ENABLE_SPEEXDSP |
-| DISABLE_UPDATE_MODULE | ENABLE_UPDATER |
-| SHARED_TEXTURE_SUPPORT_ENABLED | ENABLE_BROWSER_SHARED_TEXTURE |
-| STATIC_MBEDTLS | ENABLE_STATIC_MBEDTLS |
-| UNIX_STRUCTURE | LINUX_PORTABLE |
-| USE_QT_LOOP | ENABLE_BROWSER_QT_LOOP |
-| WITH_RTMPS | ENABLE_RTMPS |
-
 ## General CMake guidance
 
 All these commands implicitly expect to be run from within the OBS source code directory checked out via `git` including all submodules (check the [Installing and Building]() page for more details):
