@@ -101,7 +101,6 @@ Due to OBS' modular structure, some build configuration settings are available g
 | ENABLE_SNDIO | Enable sndio framework support | `OFF` | Linux |
 | ENABLE_FREETYPE | Enable support for FreeType 2 based text rendering | `ON` | macOS and Linux |
 | ENABLE_VLC | Enable support for VLC-based sources | `ON` | All |
-| ENABLE_D3D12_HOOK | Enable capture hook for Direct3D 12-based games | `OFF` | Windows |
 | ENABLE_IVCAM | Enable support for Realsense camera | `OFF` | Windows |
 
 ## Windows-Specific Options
