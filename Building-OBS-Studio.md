@@ -99,7 +99,6 @@ Due to OBS' modular structure, some build configuration settings are available g
 | ENABLE_LIBFDK | Enable building support for Fraunhofer AAC codec | `OFF` | All |
 | ENABLE_RTMPS | Enable support for TLS-based RTMP connections | `AUTO` | All |
 | ENABLE_VST | Enable VST plugin support | `ON` | All |
-| ENABLE_VST_BUNDLED_HEADERS | Enable building VST plugin with bundled headers | `ON` | All |
 | ENABLE_OSS | Enable building with Open Sound System support | `ON` | Linux |
 | ENABLE_SERVICE_UPDATES | Enable automatic streaming service updates | `OFF` | All |
 | ENABLE_SNDIO | Enable sndio framework support | `OFF` | Linux |
