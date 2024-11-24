@@ -47,7 +47,7 @@ Due to OBS' modular structure, some build configuration settings are available g
 | CMAKE_OSX_ARCHITECTURES | Specify architecture(s) to build binaries for (available values are `x86_64` and `arm64`) | `x86_64` | macOS |
 | CMAKE_OSX_DEPLOYMENT_TARGET | Minimum macOS versions to deploy binaries for | `10.13` for x86_64, `11.0` for `arm64` | macOS |
 | CEF_ROOT_DIR | Specify root directory of pre-built Chromium Embedded Framework (required for Browser source plugin) | None | All |
-| VLC_PATH | Specify directory of downloaded VLC source files (required for VST source plugin) | None | macOS and Windows |
+| VLC_PATH | Specify directory of downloaded VLC source files (required for VLC source plugin) | None | macOS and Windows |
 
 ### OBS Build Options
 
