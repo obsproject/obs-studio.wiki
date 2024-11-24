@@ -70,7 +70,6 @@ Due to OBS' modular structure, some build configuration settings are available g
 | Variable  | Description | Default | OS  |
 |-----------|-------------|---------|-----|
 | ENABLE_PLUGINS | Enable building with plugins | `ON` | All |
-| ENABLE_SPARKLE_UPDATER | Enable building with Sparkle updater framework | `OFF` | macOS | 
 | ENABLE_WAYLAND | Enable support for Wayland compositor | `ON` | Linux |
 | ENABLE_PIPEWIRE | Enable support for Pipewire graphics processing engine | `ON` | Linux |
 
