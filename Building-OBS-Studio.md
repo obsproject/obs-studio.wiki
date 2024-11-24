@@ -61,7 +61,6 @@ Due to OBS' modular structure, some build configuration settings are available g
 | OBS_BUILD_NUMBER | Continuous build number for configured build | Automatically incremented on local builds | All |
 | OBS_CODESIGN_IDENTITY | Identity to use for code signing when building OBS application bundle | `-`  | macOS |
 | OBS_CODESIGN_TEAM | Team to use for code signing when building OBS application bundle | None | macOS |
-| OBS_MULTIARCH_SUFFIX | Specific architecture suffix to use (available values are `32` or `64`) | None | Linux |
 
 ### OBS Feature Options
 
