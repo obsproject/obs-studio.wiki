@@ -95,7 +95,7 @@ Due to OBS' modular structure, some build configuration settings are available g
 | ENABLE_FFMPEG_LOGGING | Enable more verbose logging for FFmpeg-based operations | `OFF` | All |
 | ENABLE_SPEEXDSP | Enable noise suppression using SpeexDSP | `ON` | All |
 | ENABLE_RNNOISE | Enable noise suppression using RNNoise | `ON` | All |
-| ENABLE_NVAFX | Enable noise supporession using NVidia Audio Effects SDK | `ON` | Windows |
+| ENABLE_NVAFX | Enable noise suppression using NVidia Audio Effects SDK | `ON` | Windows |
 | ENABLE_LIBFDK | Enable building support for Fraunhofer AAC codec | `OFF` | All |
 | ENABLE_RTMPS | Enable support for TLS-based RTMP connections | `AUTO` | All |
 | ENABLE_VST | Enable VST plugin support | `ON` | All |
