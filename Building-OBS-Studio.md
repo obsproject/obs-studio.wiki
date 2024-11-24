@@ -59,8 +59,8 @@ Due to OBS' modular structure, some build configuration settings are available g
 | ENABLE_PORTABLE_CONFIG | Enable support for portable config file location | `OFF` | All |
 | OBS_VERSION_OVERRIDE | Specify OBS version for configured build | Most recent Git tag | All |
 | OBS_BUILD_NUMBER | Continuous build number for configured build | Automatically incremented on local builds | All |
-| OBS_CODESIGN_IDENTITY | Identity to use for code signing when building OBS application bundle | `-`  | macOS |
-| OBS_CODESIGN_TEAM | Team to use for code signing when building OBS application bundle | None | macOS |
+| OBS_CODESIGN_IDENTITY | Identity to use for code signing on macOS | `-`  | macOS |
+| OBS_CODESIGN_TEAM | Team to use for code signing on macOS | None | macOS |
 
 ### OBS Feature Options
 
