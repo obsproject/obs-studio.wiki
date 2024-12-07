@@ -4,11 +4,11 @@ obs-browser introduces a cross-platform Browser Source, powered by the [Chromium
 
 Additionally, obs-browser enables Service Integration (linking third party services) and Browser Docks (webpages loaded into the interface itself) on all supported platforms, except for Wayland (Linux).
 
-## Browser Drag n Drop
+## Browser Drag and Drop
 
 OBS supports dragging URLs into OBS in order to add them as a browser source which can be incredibly useful for things like stream widgets and overlays. Some source properties can be preconfigured via URL arguments or using the DataTransfer API.
 
-Some examples and additional details are available on this [demonstration page](--remote-allow-origins).
+Some examples and additional details are available on this [demonstration page](https://obsproject.com/tools/browser-drag-and-drop).
 
 
 ## Dev Tools
