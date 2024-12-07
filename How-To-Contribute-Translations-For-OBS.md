@@ -22,8 +22,6 @@ Strings may contain words on a technical level. Do not suggest a translation if 
 * If you see something that has been translated well, vote it up!
 * If you see something that has been translated poorly, vote it down and make a new suggestion!
 
-
-Contact [Vainock](https://crowdin.com/messages/create/15326052/51028) in case of need.
 Crowdin's Knowledge Base provides information on [getting started](https://support.crowdin.com/for-volunteer-translators/#explore-your-workspace).
 
 Changes you make on Crowdin will be included in the next major release.
