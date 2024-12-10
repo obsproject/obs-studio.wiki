@@ -83,7 +83,7 @@ Same deal here: some options really specific, others renamed.
 ## Pre-Analysis
 Parameter | Options | Default | Explanation
 -- | -- | -- | --
-**EnablePreAnalysis** | b | False | Pseudo 2-pass for a certain number of frames. Enabling will disable VBAQ. GPU load hit (spends traditional 3d/render resources). This is the _only_ PA property that gets affected by codec names (`EnablePreAnalysis` for H.264, `HevcEnablePreAnalysis` for H.265`, `Av1EnablePreAnalysis` for AV1).
+**EnablePreAnalysis** | b | False | Pseudo 2-pass for a certain number of frames. Enabling will disable VBAQ. GPU load hit (spends traditional 3d/render resources). This is the _only_ PA property that gets affected by codec names (`EnablePreAnalysis` for H.264, `HevcEnablePreAnalysis` for H.265, `Av1EnablePreAnalysis` for AV1).
 **PASceneChangeDetectionEnable** | b | True | Akin to scenecut (adaptive I-frame insertion). Safest to disable for HLS transcode platforms, as is potentially risky for muxer segment/split.
 **PAFrameSadEnable** | b | True | Frame SAD (Sum of Absolute Difference) algorithm
 **PALookAheadBufferDepth** | i | 0 | Pre-Analysis lookahead buffer size
