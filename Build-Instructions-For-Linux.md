@@ -1,140 +1,64 @@
-**Note:** as of May 1, 2019, [Facebook live now mandates the use of RTMPS](https://developers.facebook.com/docs/graph-api/changelog/breaking-changes/#live-api-4-24). That functionality requires your distro's [mbed TLS](https://tls.mbed.org/) package, which [obs-studio/cmake/Modules/FindMbedTLS.cmake script](https://github.com/obsproject/obs-studio/blob/master/cmake/Modules/FindMbedTLS.cmake) searches for at compile time.
+* **Note:** OBS will not run by default from within the build directory, throwing an error similar to "error while loading shared libraries: libobs-frontend-api.so.0: cannot open shared object file: No such file or directory". Use the portable mode options for running the binaries without doing a system install.
 
-**Note:** Do not use the GitHub source .tar as it does not include all the required source files. Always use the appropriate Git tag with the associated submodules.
+<br>
+<br>
 
-**Note:** OBS will not run by default from within the build directory, throwing an error similar to "error while loading shared libraries: libobs-frontend-api.so.0: cannot open shared object file: No such file or directory". Use the portable mode options for running the binaries without doing a system install.
 
-# Debian-based build directions
+# Getting the dependencies and source
 
-The build procedure described here allows full customization of the desired build configuration but also require manual setup and preparation.  
-Available CMake configuration variables can be found in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake).
+## Dependencies
 
-### Prerequisites
+The required dependencies and how to set them up will vary based on your distro :
 
-* Debian Bullseye / Bookworm
-* CMake 3.16 or newer (3.25+ on Bookworm)
-* Git
-* Ninja
-* *Optional:* Ccache to improve compilation speeds on consecutive builds
-* For browser source and browser panel support, the pre-built CEF framework is needed:
-  * Chromium Embedded Framework (CEF) [x86_64](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz)
-* Several additional dependencies (see step 2 below)
+<details>
+<summary> <strong>Debian-based</strong> </summary>
 
-### Build procedure
-
-#### 1. Get the source code
-
-1. Open a Terminal window, create and switch to a directory you want to have OBS checked out
-2. Clone the repository including **submodules**: `git clone --recursive https://github.com/obsproject/obs-studio.git`
-
-(If you do not know what submodules are, or you are not using Git from the command line, **PLEASE make sure to fetch the submodules too**.)
-
-#### 2. Get the dependencies
-
-* To download and set up the preconditions mentioned above install the following packages using `apt`:
-    * Build system dependencies
-    ```
-    sudo apt install cmake ninja-build pkg-config clang clang-format build-essential curl ccache git zsh
-    ```
-
-    * OBS dependencies (core):
-    ```
-    sudo apt install libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libx264-dev libcurl4-openssl-dev libmbedtls-dev libgl1-mesa-dev libjansson-dev libluajit-5.1-dev python3-dev libx11-dev libxcb-randr0-dev libxcb-shm0-dev libxcb-xinerama0-dev libxcb-composite0-dev libxcomposite-dev libxinerama-dev libxcb1-dev libx11-xcb-dev libxcb-xfixes0-dev swig libcmocka-dev libxss-dev libglvnd-dev libgles2-mesa-dev libwayland-dev librist-dev libsrt-openssl-dev libpci-dev libpipewire-0.3-dev libqrcodegencpp-dev uthash-dev
-    ```
-
-    * OBS Qt6 dependencies (UI):
-    ```
-    sudo apt install \
-           qt6-base-dev \
-           qt6-base-private-dev \
-           qt6-svg-dev \
-           qt6-wayland \
-           qt6-image-formats-plugins
-    ```
-
-    * Plugin dependencies:
-    ```
-    sudo apt install \
-           libasound2-dev \
-           libfdk-aac-dev \
-           libfontconfig-dev \
-           libfreetype6-dev \
-           libjack-jackd2-dev \
-           libpulse-dev libsndio-dev \
-           libspeexdsp-dev \
-           libudev-dev \
-           libv4l-dev \
-           libva-dev \
-           libvlc-dev \
-           libvpl-dev \
-           libdrm-dev \
-           nlohmann-json3-dev \
-           libwebsocketpp-dev \
-           libasio-dev
-    ```
-
-#### 3. Set up the build project
-
-1. Run CMake to generate a build environment
-
+* Build system dependencies
 ```
-cmake -S . -B YOUR_BUILD_DIRECTORY -G Ninja \
-	-DCEF_ROOT_DIR="../obs-build-dependencies/cef_binary_6533_linux_x86_64" \
-	-DENABLE_PIPEWIRE=OFF \
-	-DENABLE_AJA=0 \
-        -DENABLE_WEBRTC=0
+sudo apt install cmake ninja-build pkg-config clang clang-format build-essential curl ccache git zsh
 ```
 
-**Optional Settings:**
+* OBS dependencies (core):
+```
+sudo apt install libavcodec-dev libavdevice-dev libavfilter-dev libavformat-dev libavutil-dev libswresample-dev libswscale-dev libx264-dev libcurl4-openssl-dev libmbedtls-dev libgl1-mesa-dev libjansson-dev libluajit-5.1-dev python3-dev libx11-dev libxcb-randr0-dev libxcb-shm0-dev libxcb-xinerama0-dev libxcb-composite0-dev libxcomposite-dev libxinerama-dev libxcb1-dev libx11-xcb-dev libxcb-xfixes0-dev swig libcmocka-dev libxss-dev libglvnd-dev libgles2-mesa-dev libwayland-dev librist-dev libsrt-openssl-dev libpci-dev libpipewire-0.3-dev libqrcodegencpp-dev uthash-dev
+```
 
-2. To enable PipeWire support change `-DENABLE_PIPEWIRE` to `ON`
-3. To disable browser source support (e.g. for 32-bit builds) set `-DENABLE_BROWSER` to `OFF`
-4. To change the build type, pass either `Debug`, `Release`, `RelWithDebInfo`, or `MinSizeRel` as `-DCMAKE_BUILD_TYPE`
+* OBS Qt6 dependencies (UI):
+```
+sudo apt install \
+       qt6-base-dev \
+       qt6-base-private-dev \
+       qt6-svg-dev \
+       qt6-wayland \
+       qt6-image-formats-plugins
+```
 
-**NOTE:** When building OBS with `ENABLE_RELOCATABLE` disabled, OBS expects GNU-based install paths (e.g. `/usr/local/[bin,lib,share]`) and is built for a single architecture only. To create separate builds for 32-bit and 64-bit architectures, always enable portable builds.
+* Plugin dependencies:
+```
+sudo apt install \
+       libasound2-dev \
+       libfdk-aac-dev \
+       libfontconfig-dev \
+       libfreetype6-dev \
+       libjack-jackd2-dev \
+       libpulse-dev libsndio-dev \
+       libspeexdsp-dev \
+       libudev-dev \
+       libv4l-dev \
+       libva-dev \
+       libvlc-dev \
+       libvpl-dev \
+       libdrm-dev \
+       nlohmann-json3-dev \
+       libwebsocketpp-dev \
+       libasio-dev
+```
 
-**NOTE:** On Ubuntu 22.04, librist-dev is not provided. Add `-DENABLE_NEW_MPEGTS_OUTPUT=OFF` to disable the feature that relies on it.
+***
+</details>
 
-#### 4. Build the project
-
-1. Run `cmake --build YOUR_BUILD_DIRECTORY` to build the entire OBS project
-2. Run `cmake --build YOUR_BUILD_DIRECTORY -t libobs` to build only libobs or any other valid target
-3. Run `cmake --build YOUR_BUILD_DIRECTORY -t clean` to clean your current build directory
-
-#### 5. Create a Debian package
-
-1. Run `cmake --build YOUR_BUILD_DIRECTORY --target package`. CMake will handle all operations necessary to create a `.deb` package archive, including necessary dependencies.
-
-#### 6. Install the project
-
-**6.1. Holding back the PPA obs-studio Package**  
-
-The current Debian Bullseye and Bookworm PPA versions of obs-studio are built against Qt5 along with them being legacy builds of OBS it can break the functionality of plugins built for OBS 28+ as plugins for 28+ are built against Qt6, this Qt version mismatch has been shown to lead to OBS failing to start when plugins built for 28+ are installed in a system that has the Qt5 legacy OBS installed due to the way that Qt handles Qt version mismatch errors.  
-
-To avoid apt installing the PPA version over the local build version a package hold needs to be placed onto the obs-studio PPA package to block apt from installing the PPA version over the locally built version when running system updates, the effect of the package hold will preserve the locally built version of OBS through system updates.  
-
-To hold back the PPA package follow these instructions:  
-
-1. Run `sudo apt-mark hold obs-studio` to mark the PPA version of obs-studio as a held-back package.  
-
-If you need to undo the PPA package hold in the future run `sudo apt-mark unhold obs-studio`, afterwards when you run `sudo apt update && sudo apt upgrade` in the normal way apt will install the PPA version of obs-studio and remove the locally built version in the process.
-
-**6.2. Installing with the APT package manager**   
-
-Using apt to manage your locally built package means that installation and updating of the local package is all handled by apt which is the recommended method of package handling on Debian, this leaves your system clean after a package install or removal and makes package upgrades as simple as generating a new build and installing it with the method described in this section.  
-
-1. From your obs-studio folder navigate into your build directory.  
-2. Inside the build directory run `sudo apt install ./obs-studio-29.1.1-*-Linux.deb`  
-Replacing `29.1.1` in the command above with the version of obs-studio that you have packaged.  
-apt will then install the locally built obs-studio `.deb` package into `/usr/local/`.  
-
-**7. Custom install location**  
-Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or can be customised with the `--prefix` switch:
-
-1. Run `cmake --install YOUR_BUILD_DIRECTORY` to install OBS to the prefix the project was configured with
-2. Run `cmake --install YOUR_BUILD_DIRECTORY --prefix <YOUR_INSTALL_LOCATION>` to install OBS to a custom location
-
-# Red Hat-based
+<details>
+<summary> <strong>Red Hat-based</strong> </summary>
 
 * Get RPM Fusion at http://rpmfusion.org/Configuration/
 
@@ -188,39 +112,11 @@ Installation will use the directory specified via `-DCMAKE_INSTALL_PREFIX` or ca
 
   * If `speexdsp-devel` is not available, it can be built from source (https://gitlab.xiph.org/xiph/speexdsp)
 
-* Building and installing OBS:
+***
+</details>
 
-  * If building with browser source:
-
-      ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
-      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
-      make -j4
-      sudo make install
-      echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/local.conf -a
-      sudo ldconfig
-      ```
-
-  * If building without browser source:
-
-      ```bash
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DENABLE_BROWSER=OFF -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
-      make -j4
-      sudo make install
-      echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/local.conf -a
-      sudo ldconfig
-      ```
-
-* By default OBS installs libraries in /usr/local/lib.
-
-# Fedora
+<details>
+<summary> <strong>Fedora</strong> </summary>
 
 * Add the RPM Fusion repo. This is required for `x264-devel`.
 
@@ -287,37 +183,11 @@ sudo dnf install \
           x264-devel
    ```
 
-* Building and installing OBS:
+***
+</details>
 
-  * If building with browser source:
-
-      ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
-      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DENABLE_WEBRTC=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
-      make -j$(nproc)
-      sudo make install
-      echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/local.conf -a
-      sudo ldconfig
-      ```
-
-  * If building without browser source:
-
-      ```bash
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DENABLE_BROWSER=OFF -DENABLE_AJA=OFF -DENABLE_NEW_MPEGTS_OUTPUT=OFF -DENABLE_WEBRTC=OFF -DCMAKE_POSITION_INDEPENDENT_CODE=ON ..
-      make -j$(nproc)
-      sudo make install
-      echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/local.conf -a
-      sudo ldconfig
-      ```
-
-# openSUSE
+<details>
+<summary> <strong>openSUSE</strong> </summary>
 
 * See [openSUSE install instructions](install-instructions#opensuse-unofficial) for details on adding Packman repository.
 
@@ -348,58 +218,120 @@ sudo dnf install \
                 libxss-dev
    ```
 
-* Building and installing OBS:
+***
+</details>
 
-  * If building with browser source:
+### OBS-browser
 
-      ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
-      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DCMAKE_INSTALL_PREFIX=/usr -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF ..
-      make -j4
-      sudo make install
-      ```
+If you wish to build OBS with browser support, you will need to download the pre-built obs-browser CEF framework (or build it yourself, but that is beyond the scope of this guide) and uncompress it in a folder that will be accessible to cmake.\
+Version 127.0.6533.100, for use with OBS 31+ can be found [here](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz).
 
-  * If building without browser source:
+<!-- CHECK : Should we also link to older versions? is there any way to setup a permalink to latest?  -->
 
-      ```bash
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DLINUX_PR=1 -DCMAKE_INSTALL_PREFIX=/usr -DBUILD_BROWSER=OFF -DENABLE_AJA=OFF ..
-      make -j4
-      sudo make install
-      ```
+## Source code
 
-# Linux portable mode (all distros)
+1. Open a Terminal window, create and switch to a directory you want to have OBS checked out into.
+2. Clone the repository including **submodules**: `git clone --recursive https://github.com/obsproject/obs-studio.git`
 
-* Please note that you need to install the build dependencies for your distribution before following these steps. See above.
+If you do not know what submodules are, or you are not using Git from the command line, **PLEASE make sure to fetch the submodules too**. Do not use the GitHub source .tar as it does not include all the required source files. Always use the appropriate Git tag with the associated submodules.
 
-* You can build in portable mode on Linux, which installs all the files to an isolated directory.
 
-  * If building with browser source:
+<br>
+<br>
 
-      ```bash
-      wget https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz
-      tar -xf ./cef_binary_6533_linux_x86_64.tar.xz
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DENABLE_RELOCATABLE=ON -DENABLE_PORTABLE_CONFIG=ON -DCMAKE_INSTALL_PREFIX="${HOME}/obs-studio-portable" -DENABLE_BROWSER=ON -DCEF_ROOT_DIR="../../cef_binary_6533_linux_x86_64" -DENABLE_AJA=OFF ..
-      make -j4 && make install
-      ```
+# Configuring the build
 
-  * If building without browser source:
+Configuring the build project is done through cmake presets, e.g.:
+```
+cmake --preset <preset_name>
+```
 
-      ```bash
-      git clone --recursive https://github.com/obsproject/obs-studio.git
-      cd obs-studio
-      mkdir build && cd build
-      cmake -DENABLE_RELOCATABLE=ON -DENABLE_PORTABLE_CONFIG=ON -DCMAKE_INSTALL_PREFIX="${HOME}/obs-studio-portable" -DENABLE_BROWSER=OFF -DENABLE_AJA=OFF ..
-      make -j4 && make install
-      ```
+It is recommended that you create your own preset in order to easily change the options you need. This is done by creating a `CMakeUserPresets.json` file and specifiying your custom preset in it. See the cmake-presets [documentation](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html) for details.\
+Alternatively, you can specify options overrides directly on the command line with the `-D` switch, e.g.:
+```
+cmake --preset <preset_name> -DENABLE_BROWSER=ON
+```
+to set `ENABLE_BROWSER` to `ON`.
 
-* After that, you should have a portable install in `~/obs-studio-portable`. Change to `bin/64bit` or `bin/32bit` and then simply run: `./obs`
+It is recommended you configure your build to run in portable mode.
+The intricacies of which folder to install to for a system install, or how to create a package for a given manager vary from distro to distro and are outside the scope of this guide.
+
+<br>
+
+## Common build options
+
+Available build options are listed in the [CMake build system documentation](https://github.com/obsproject/obs-studio/wiki/building-obs-studio#cmake). We'll cover here the commonly needed ones for Linux builds.
+
+### Portable mode
+To configure a build that can be launched in portable mode, you need :
+* `"ENABLE_RELOCATABLE": true,`
+* `"ENABLE_PORTABLE_CONFIG": true,`
+* `"CMAKE_INSTALL_PREFIX": {"type": "STRING", "value": "<path_to_install_to>"},`
+
+### OBS-browser
+To configure a build with browser support, you need :
+* `"ENABLE_BROWSER" : true,`
+* `"CEF_ROOT_DIR": {"type": "STRING", "value": "<path_to_CEF_Framework>"},`\
+ (I.e., the path to which you uncompressed the file downloaded in [the section above](#obs-browser))
+
+### Deprecation as warning
+By default deprecations are treated as errors and stop the build process. This can easily break the build if you are not compiling with the exact same versions that OBS is set for.\
+To allow for deprecation to be treated as warnings, use :
+* `"OBS_COMPILE_DEPRECATION_AS_WARNING": true,`
+
+### Nvenc
+There are two options to enable/disable building with NVENC :
+* `"ENABLE_NVENC"` for the native obs-nvenc
+* `"ENABLE_FFMPEG_NVENC"` for the ffmpeg-provided nvenc
+
+### LibajanTV2
+By default, OBS is configured to build with AJA I/O devices support enabled. This requires [libajantv2](https://github.com/aja-video/libajantv2) to be installed.
+Alternatively, you can disable it with :
+* `"ENABLE_AJA": false,`
+
+
+## Distro-specific build options
+<details>
+<summary> <strong>Ubuntu 22.04</strong> </summary>
+
+On Ubuntu 22.04, librist-dev is not available. Use `"ENABLE_NEW_MPEGTS_OUTPUT": false,` to disable the feature that relies on it (SRT output).
+
+***
+</details>
+
+<details>
+<summary> <strong>Red Hat-based</strong> </summary>
+
+On Red Hat-based distros, you need to configure with `"CMAKE_POSITION_INDEPENDENT_CODE": true,`.
+<!-- Need norihiro' confirmation on whether this is still necessary -->
+
+***
+</details>
+
+<br>
+<br>
+
+# Building and installing
+
+Once you properly configured your build project, you can build and install it with :
+```
+cmake --build <build_dir> && cmake --install
+```
+where `<build_dir>` is the build folder of the preset you used (`build_ubuntu` for the default `ubuntu` preset)
+
+if you configured it to run as portable, you can then launch obs with:
+```
+<portable_install_path>/bin/obs -p
+```
+
+<br>
+
+Building only libobs can be done with :
+```
+cmake --build <build_dir> -t libobs
+```
+
+Cleaning the build directory can be done with :
+```
+cmake --build <build_dir> -t clean
+```
