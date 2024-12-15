@@ -1,1 +1,0 @@
-@simplexpay.link
