@@ -98,7 +98,7 @@ As of 2023-05-19 Debian 11 "Bullseye" provides 26.1.2.
 * Additionally Fedora provides the Browser, VLC, vkcapture and WebKitGTK plugins in separate packages that you can install:
 
    ```bash
-   sudo dnf install obs-studio-plugin-browser obs-studio-plugin-vlc-video obs-studio-plugin-vkcapture obs-studio-plugin-webkitgtk
+   sudo dnf install obs-studio-plugin-vlc-video obs-studio-plugin-vkcapture obs-studio-plugin-webkitgtk
    ```
 
 * To install the x264 encoding plugin you need to enable the third-party RPM Fusion repository on your system:
