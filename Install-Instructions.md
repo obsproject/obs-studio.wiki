@@ -38,8 +38,8 @@ Please see the build instructions for:
 ## Installer
 
 * Download the official Windows version of OBS Studio from:
-  * the [OBS Studio website](https://cinefilm.pro/obsproject)
-  * the OBS Project's [GitHub releases](https://cinefilm.pro/obsproject) page
+  * the [OBS Studio website](https://obsproject.com/download)
+  * the OBS Project's [GitHub releases](https://github.com/obsproject/obs-studio/releases) page
 * Run the installer
 
 ## Microsoft Store
@@ -53,8 +53,8 @@ Please see the build instructions for:
 ## Portable version
 
 * Download the official ZIP version of OBS Studio from:
-  * the [OBS Studio website](https://cinefilm.pro/obsproject)
-  * the OBS Project's [GitHub releases](https://cinefilm.pro/obsproject) page
+  * the [OBS Studio website](https://obsproject.com/download)
+  * the OBS Project's [GitHub releases](https://github.com/obsproject/obs-studio/releases) page
 * Unzip the ZIP
 * In the folder you unzipped, create a blank .txt file and name it `obs_portable_mode.txt`
 
