@@ -92,7 +92,11 @@ Please see the build instructions for:
     ```bash
     sudo pacman -S v4l2loopback-dkms
     ```
-  OBS Studio will normally load the module while starting the virtual camera if the module was not already loaded.
+  OBS Studio will normally load the module while starting the virtual camera if the module was not already loaded. This requires a working `polkit` setup.
+
+  Alternatively, you can also load the module manually using `modprobe v4l2loopback exclusive_caps=1 card_label='OBS Virtual Camera'`. You can also use `modprobe.d` conf files to automate this.
+
+  In either case, please refer to your distros documentation on how to do this.
 
 ## Supported builds
 
