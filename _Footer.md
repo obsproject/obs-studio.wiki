@@ -1,1 +1,1 @@
-[obsproject.com](https://obsproject.com)
+[obsproject.com]https://github.com/obsproject/obs-studio.wiki.git(https://obsproject.com)
