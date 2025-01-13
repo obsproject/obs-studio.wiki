@@ -46,6 +46,7 @@ on how it works. The WHIP standard is [here](https://datatracker.ietf.org/doc/dr
 
 ## Clients
 * [BitWHIP](https://github.com/bitwhip/bitwhip) - WHIP publisher and player
+* [Larix Broadcaster](https://softvelum.com/larix/)
 * [GStreamer](https://gstreamer.freedesktop.org/documentation/webrtc/index.html?gi-language=c)
 * [FFMpeg PR](https://github.com/ossrs/ffmpeg-webrtc)
 
@@ -55,6 +56,7 @@ on how it works. The WHIP standard is [here](https://datatracker.ietf.org/doc/dr
 * [LiveKit](https://github.com/livekit/livekit)
 * [OvenMediaEngine](https://github.com/AirenSoft/OvenMediaEngine)
 * [SRS](https://github.com/ossrs/srs)
+* [XIU](https://www.rustxiu.com/)
 
 ## Libraries
 * [C#](https://github.com/sipsorcery-org/sipsorcery)
