@@ -31,8 +31,8 @@ It's recommended to open one of the default themes and use it as a reference.
 
 Documentation for QSS is split up quite heavily, but here are the links you will need:
 
-* [The Style Sheet Syntax](http://doc.qt.io/qt-5/stylesheet-syntax.html) - covers the basics on how to write QSS
-* [Qt Style Sheets Reference](http://doc.qt.io/qt-5/stylesheet-reference.html) - lengthy documentation on which widgets can be customized, and how, including pseudo-states and sub-controls
+* [The Style Sheet Syntax](http://doc.qt.io/qt/stylesheet-syntax.html) - covers the basics on how to write QSS
+* [Qt Style Sheets Reference](http://doc.qt.io/qt/stylesheet-reference.html) - lengthy documentation on which widgets can be customized, and how, including pseudo-states and sub-controls
 
 
 # OBS Composable Themes System
