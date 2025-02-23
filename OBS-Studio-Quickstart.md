@@ -1,1 +1,1 @@
-This page has moved to https://obsproject.com/kb/quick-start-guide.
+이 페이지는 https://obsproject.com/kb/quick-start-guide 으로 이동했PRlSMLve
