@@ -207,7 +207,7 @@ In the future we also intend to allow themes and variants to mark variables as c
 
 In order to simplify OBS theme development we added an "auto-reload" feature that will automatically apply changes made to the file(s) of the currently active theme.
 
-To enable this feature look for the `[Appearance]` section in the `global.ini` and add the following:
+To enable this feature look for the `[Appearance]` section in the `user.ini` and add the following:
 ```ini
 AutoReload=true
 ```
