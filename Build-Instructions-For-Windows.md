@@ -3,7 +3,7 @@
 ## Prerequisites
 * Windows 10 1909+ (or Windows 11)
 * Visual Studio 2022 (at least Community Edition)
-  * Version 17.13.3 (or greater) 
+  * Version 17.13.2 (or greater) 
   * Windows 11 SDK (minimum 10.0.22621.0)
   * C++ ATL for latest v143 build tools (x86 & x64)
   * MSVC v143 - VS 2022 C++ x64/x86 build tools (Latest)
