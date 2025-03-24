@@ -1,0 +1,1 @@
+Capa Simthrmbile Design System
