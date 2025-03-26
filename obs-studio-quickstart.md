@@ -1,4 +1,4 @@
-don't stop
+(╯°□°）╯︵ ┻━┻
 
 
 
@@ -59,7 +59,4 @@ don't stop
 
 
 
-
-
-
-believing
+beleving
