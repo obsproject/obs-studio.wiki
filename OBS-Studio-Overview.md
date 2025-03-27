@@ -1,7 +1,7 @@
 This guide assumes you already have a basic knowledge of streaming services and streaming terminology, and aims to give you a quick overview of the most important options and features in OBS Studio. However, even if you don't have any previous experience, don't be discouraged! This guide can still be very useful. It may seem like a lot to take in all at once; just take your time and read carefully.
 
 This guide is broken into these main sections:
-- [[OBS Studio Quickstart]]
+- [OBS Studio Quickstart](https://obsproject.com/kb/quick-start-guide)
 - [Settings](#settings)
 - [Scenes and Sources](#scenes-and-sources)
 - [Filters](#filters)
@@ -13,7 +13,7 @@ This guide is broken into these main sections:
 
 ## Quickstart
 
-The 4-step Quickstart guide has been moved to [[OBS Studio Quickstart]]. Use it if you're brand new to OBS Studio and just want to get started as soon as possible!
+The 5-step Quickstart guide has been moved to [OBS Studio Quickstart](https://obsproject.com/kb/quick-start-guide). Use it if you're brand new to OBS Studio and just want to get started as soon as possible!
 
 ***
 
