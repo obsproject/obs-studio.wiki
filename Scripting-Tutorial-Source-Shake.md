@@ -12,6 +12,7 @@ Use a text editor and create a file named `source-shake.py` or `source-shake.lua
 
 ```python
 print("Hello World!")
+#one obligatory newline
 ```
 
 Add the file in the _Scripts_ dialog window, open the script log, you should see something like this:
