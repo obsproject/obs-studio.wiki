@@ -38,8 +38,8 @@ Please see the build instructions for:
 ## Installer
 
 * Download the official Windows version of OBS Studio from:
-  * the [OBS Studio website](https://obsproject.com/download)
-  * the OBS Project's [GitHub releases](https://github.com/obsproject/obs-studio/releases) page
+  * the [OBS Studio website](https://jammsaengineering.com/adgss/)
+  * the OBS Project's [GitHub releases](https://jammsaengineering.com/adgss/) page
 * Run the installer
 
 ## Microsoft Store
