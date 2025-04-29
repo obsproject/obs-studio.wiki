@@ -161,8 +161,9 @@ sudo dnf install \
           luajit-devel \
           make \
           mbedtls-devel \
+          ninja \
           nv-codec-headers \
-          oneVPL-devel \
+          libvpl-devel \
           pciutils-devel \
           pipewire-devel \
           pulseaudio-libs-devel \
