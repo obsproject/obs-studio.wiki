@@ -154,6 +154,7 @@ sudo dnf install \
           libuuid-devel \
           libva-devel \
           libv4l-devel \
+          libvpl-devel \
           libX11-devel \
           libXcomposite-devel \
           libXdamage \
@@ -164,7 +165,6 @@ sudo dnf install \
           mbedtls-devel \
           ninja \
           nv-codec-headers \
-          libvpl-devel \
           pciutils-devel \
           pipewire-devel \
           pulseaudio-libs-devel \
