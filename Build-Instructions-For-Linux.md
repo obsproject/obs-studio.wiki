@@ -169,6 +169,7 @@ sudo dnf install \
           pipewire-devel \
           pulseaudio-libs-devel \
           python3-devel \
+          python3-glad \
           qt6-qtbase-devel \
           qt6-qtbase-private-devel \
           qt6-qtsvg-devel \
