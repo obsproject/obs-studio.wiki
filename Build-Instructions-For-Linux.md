@@ -132,6 +132,7 @@ sudo dnf install \
           alsa-lib-devel \
           asio-devel \
           cmake \
+          extra-cmake-modules \
           ffmpeg-free-devel \
           fontconfig-devel \
           freetype-devel \
