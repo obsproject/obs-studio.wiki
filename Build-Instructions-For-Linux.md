@@ -15,7 +15,7 @@ The required dependencies and how to set them up will vary based on your distro 
 
 * Build system dependencies
 ```
-sudo apt install cmake ninja-build pkg-config clang clang-format build-essential curl ccache git zsh
+sudo apt install cmake extra-cmake-modules ninja-build pkg-config clang clang-format build-essential curl ccache git zsh
 ```
 
 * OBS dependencies (core):
