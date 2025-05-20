@@ -27,7 +27,7 @@ OBS Studio's CMake options allow customization of the desired build configuratio
 * Alternatively the required dependencies can be installed using `pkg`:
     * Build system dependencies
     ```
-    sudo pkg install cmake ninja binutils pkgconf curl ccache
+    sudo pkg install cmake ninja binutils pkgconf curl ccache kf6-extra-cmake-modules
     ```
 
     * OBS dependencies (core):
