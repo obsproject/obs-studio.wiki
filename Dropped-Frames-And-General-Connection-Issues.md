@@ -155,7 +155,7 @@ Remember, OBS is unlikely be the direct cause of connection issues or dropped fr
 
 ## Contact your ISP
 
-Tt is common for Internet Service Providers (ISPs) to run maintenance or change things on their end that can cause you as a subscriber to have issues. Your connection may also be throttled by the ISP.
+It is common for Internet Service Providers (ISPs) to run maintenance or change things on their end that can cause you as a subscriber to have issues. Your connection may also be throttled by the ISP.
 
 * Contact your ISP and explaining the issue to them.
   * ***Be detailed***. Tell them exactly what you're trying to do (stream to your streaming service (Twitch/YouTube/etc.) and what's happening (connection is unstable and dropping packets).
