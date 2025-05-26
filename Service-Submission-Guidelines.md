@@ -6,7 +6,7 @@ While the same requirements apply to services that wish to add a deeper integrat
 
 # General Rules & Requirements
 
-1. You must be a representative of the service being added/updated
+1. <ins>**You must be a representative of the service being added/updated**</ins>
 2. PRs must follow our [contribution guidelines](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.rst) and [code of conduct](https://github.com/obsproject/obs-studio/blob/master/COC.rst)
 3. Only RTMP, RTMPS, and HLS based ingests are currently allowed. FTL has been deprecated and PRs for new services will no longer be accepted.
 4. If your service is available to the public, some adoption should be visible to warrant the inclusion in OBS
