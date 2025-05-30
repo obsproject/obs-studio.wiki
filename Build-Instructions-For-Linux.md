@@ -68,7 +68,7 @@ sudo apt install \
    sudo yum install \
           alsa-lib-devel \
           asio-devel \
-          cmake \
+          cmake extra-cmake-modules \
           ffmpeg-free-devel \
           fontconfig-devel \
           freetype-devel \
@@ -131,7 +131,7 @@ sudo dnf install \
    sudo dnf install \
           alsa-lib-devel \
           asio-devel \
-          cmake \
+          cmake extra-cmake-modules \
           extra-cmake-modules \
           ffmpeg-free-devel \
           fontconfig-devel \
