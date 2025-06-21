@@ -13,8 +13,6 @@ This guide is broken into these main sections:
 
 ## Quickstart
 
-https://reactive.fugi.tech/individual/1294470885717184647
-
 The 5-step Quickstart guide has been moved to [OBS Studio Quickstart](https://obsproject.com/kb/quick-start-guide). Use it if you're brand new to OBS Studio and just want to get started as soon as possible!
 
 ***
