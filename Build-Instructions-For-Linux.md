@@ -174,6 +174,7 @@ sudo dnf install \
           qt6-qtsvg-devel \
           qt6-qtwayland-devel \
           rnnoise-devel \
+          simde-devel \
           speexdsp-devel \
           srt-devel \
           swig \
