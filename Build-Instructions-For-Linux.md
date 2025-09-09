@@ -227,7 +227,7 @@ sudo dnf install \
 ### OBS-browser
 
 If you wish to build OBS with browser support, you will need to download the pre-built obs-browser CEF framework (or build it yourself, but that is beyond the scope of this guide) and uncompress it in a folder that will be accessible to cmake.\
-Version 127.0.6533.100, for use with OBS 31+ can be found [here](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64.tar.xz).
+Version 127.0.6533.100, for use with OBS 31+ can be found [here](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64_v5.tar.xz).
 
 <!-- CHECK : Should we also link to older versions? is there any way to setup a permalink to latest?  -->
 
