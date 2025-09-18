@@ -295,14 +295,6 @@ Alternatively, you can disable it with :
 
 ## Distro-specific build options
 <details>
-<summary> <strong>Ubuntu 22.04</strong> </summary>
-
-On Ubuntu 22.04, librist-dev is not available. Use `"ENABLE_NEW_MPEGTS_OUTPUT": false,` to disable the feature that relies on it (SRT output).
-
-***
-</details>
-
-<details>
 <summary> <strong>Red Hat-based</strong> </summary>
 
 On Red Hat-based distros, you need to configure with `"CMAKE_POSITION_INDEPENDENT_CODE": true,`.
