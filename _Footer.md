@@ -1,1 +1,1 @@
-[obsproject.com] (https://obsproject.com)
+[obsproject.com](https://obsproject.com)
