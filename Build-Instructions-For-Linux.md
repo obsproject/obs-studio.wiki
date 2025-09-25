@@ -229,6 +229,8 @@ sudo dnf install \
 If you wish to build OBS with browser support, you will need to download the pre-built obs-browser CEF framework (or build it yourself, but that is beyond the scope of this guide) and uncompress it in a folder that will be accessible to cmake.\
 Version 127.0.6533.120, for use with OBS 32+ can be found [here](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_x86_64_v6.tar.xz).
 
+While ARM is not yet fully supported by OBS, we still provide a prebuilt CEF if you're wanting to head into the danger zone, which can be found [here](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_aarch64_v6.tar.xz).
+
 <!-- CHECK : Should we also link to older versions? is there any way to setup a permalink to latest?  -->
 
 ## Source code
