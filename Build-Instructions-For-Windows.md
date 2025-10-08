@@ -24,7 +24,7 @@
     - Any other CMake variables can be provided as usual and can also override variables set by the preset if necessary
 
 > [!IMPORTANT]  
-> Do not overide the [-Generator/-G] [https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html] flag to anything other than `Visual Studio XX 20XX`
+> Do not overide the [-Generator/-G](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html) flag to anything other than `Visual Studio XX 20XX`
 > as Cmake will not populate it's Windows 11 SDK variable, and cause the config to fail.
 > Cmake will also overide `CXX`, `CC` and `LD` Variables, so please ensure `CCFLAGS`, `CXXFLAGS` `LDFLAGS` are  properly reconfigured if set
 
