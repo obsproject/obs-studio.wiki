@@ -37,7 +37,7 @@ xcodebuild                                                 \
   -parallelizeTargets                                      \
   -destination "generic/platform=macOS,name=Any Mac"
 ```
-3. Run the app via `open UI/<Debug|Release|RelWithDebInfo|MinSizeRel>/OBS.app`
+3. Run the app via `open frontend/<Debug|Release|RelWithDebInfo|MinSizeRel>/OBS.app`
 
 **HINT:** You can install the tool `xcbeautify` to make the `xcodebuild` output more readable - the suggested way to run the build command changes slightly in that case: `set -o pipefail && <xcodebuild command> 2>&1 | xcbeautify`
 
