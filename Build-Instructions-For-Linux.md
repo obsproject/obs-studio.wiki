@@ -51,9 +51,7 @@ sudo apt install \
        libdrm-dev \
        nlohmann-json3-dev \
        libwebsocketpp-dev \
-       libasio-dev \
-       librnnoise-dev \
-       ffnvcodec-dev
+       libasio-dev
 ```
 
 ***
