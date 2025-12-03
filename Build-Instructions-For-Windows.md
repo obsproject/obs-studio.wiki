@@ -8,7 +8,7 @@
   * C++ ATL for latest v143 build tools (x86 & x64)
   * MSVC v143 - VS 2022 C++ x64/x86 build tools (Latest)
 * Git for Windows
-* CMake 3.28 or newer
+* [CMake](https://cmake.org/) 3.28 or newer
 
 ## Configure Build Project
 
