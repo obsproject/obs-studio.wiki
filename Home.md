@@ -1,6 +1,6 @@
 **OBS Studio** is a free and open source software for video recording and live streaming.
 
-If you're looking for any kind of assistance OBS Studio, the site has a help portal with links to resources and our support channels:
+If you're looking for any kind of assistance with OBS Studio, the site has a help portal with links to resources and our support channels:
 
 * [OBS Studio Help Portal](https://obsproject.com/help), which contains:
     * [Knowledge Base](https://obsproject.com/kb)
