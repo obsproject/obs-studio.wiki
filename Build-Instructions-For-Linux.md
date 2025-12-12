@@ -83,7 +83,7 @@ sudo apt install \
           libcurl-devel \
           libdrm-devel \
           libglvnd-devel \
-          libjansson-devel \
+          jansson-devel \
           libuuid-devel \
           libva-devel \
           libv4l-devel \
