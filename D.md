@@ -1,0 +1,1 @@
+cmake --build <build_dir> && cmake --install cmake --build <build_dir> && cmake --install
