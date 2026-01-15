@@ -74,3 +74,7 @@ In each generation, there were many exceptions that do *not* support NVENC. Thes
 - [https://www.techpowerup.com/gpu-specs/-gm108.g761](https://www.techpowerup.com/gpu-specs/-gm108.g761)
 - [https://www.techpowerup.com/gpu-specs/-gp108.g808](https://www.techpowerup.com/gpu-specs/-gp108.g808)
 - [https://www.techpowerup.com/gpu-specs/-gp108b.g887](https://www.techpowerup.com/gpu-specs/-gp108b.g887)
+
+### Nvidia Developer Site Outlining encode/decode support including NVENC
+
+- [https://developer.nvidia.com/video-encode-decode-support-matrix](https://developer.nvidia.com/video-encode-decode-support-matrix)
