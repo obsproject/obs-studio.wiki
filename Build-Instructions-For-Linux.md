@@ -231,6 +231,10 @@ Version 127.0.6533.120, for use with OBS 32+ can be found [here](https://cdn-fas
 
 While ARM is not yet fully supported by OBS, we still provide a prebuilt CEF if you're wanting to head into the danger zone, which can be found [here](https://cdn-fastly.obsproject.com/downloads/cef_binary_6533_linux_aarch64_v6.tar.xz).
 
+You will need to provide the option with the `cmake` flag: `-DCEF_ROOT_DIR=/path/to/extracted/cef/`
+
+You may also need to install librnoise. You can do that by installing `libffmpeg-nvenc-dev`
+
 <!-- CHECK : Should we also link to older versions? is there any way to setup a permalink to latest?  -->
 
 ## Source code
