@@ -1,7 +1,7 @@
 So you want to contribute programming for OBS Studio? Great! Whether you're making a new plugin or tinkering with OBS's core, we appreciate all contributions to the project. Follow this guide to get up and running.
 
 ## A few things to know
-If you're interested in doing OBS Studio development, you should be experienced in both the C and C++ programming languages, and Objective-C for Apple systems (optionally). It is highly recommended that you read [OBS Studio's Contributing guide](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.rst) so that you know code guidelines as well as what is required when you want to submit a change.
+If you're interested in doing OBS Studio development, you should be experienced in both the C and C++ programming languages, and Objective-C for Apple systems (optionally). It is highly recommended that you read [OBS Studio's Contributing guide](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.md) so that you know code guidelines as well as what is required when you want to submit a change.
 
 ## Developer Chat
 Our developer community is always helpful to new developers wanting to get their feet wet with OBS programming. If you ever need help you can join the developer chat on Discord here: **[https://discord.gg/obsproject](https://discord.gg/obsproject)**
