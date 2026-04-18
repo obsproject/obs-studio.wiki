@@ -13,7 +13,7 @@ More info about OBS Studio can be found in the Readme:
 
 Developers see the getting started tutorial, contributing guidelines, and copying info:
 * [[Getting Started with OBS Studio Development]]
-* [Contributing](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.rst)
+* [Contributing](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.md)
 * [Copying](https://github.com/obsproject/obs-studio/blob/master/COPYING)
 
 For development-related questions, there is also a forum available:  
