@@ -1,4 +1,4 @@
-**NOTE:** Since March 2023, `obs-studio` uses an updated build system on macOS that automated most steps required in old build systems. Build instructions for the legacy build system are retained in this document, albeit in a simplified form reflecting the suggested way macOS builds should be approached.
+**NOTE:** Since March 2023, `obs-studio` uses an updated build system on macOS that automated most steps required in old build systems. Build instructions for the legacy build system for OBS Studio 28.0 to 29.1 are retained in this document [below](https://github.com/obsproject/obs-studio/wiki/Build-Instructions-For-Mac#legacy-build-instructions).
 
 ## Prerequisites
 * macOS 14.1 (minimum: macOS 13.5)
