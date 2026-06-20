@@ -2,13 +2,13 @@
 
 ## Prerequisites
 * Windows 10 1909+ (or Windows 11)
-* [Visual Studio](https://visualstudio.microsoft.com/) 2022 or newer
-  * Version 17.13.2 (or greater) 
-  * Windows 11 SDK (minimum 10.0.22621.0)
-  * C++ ATL for latest v143 build tools (x86 & x64)
-  * MSVC v143 - VS 2022 C++ x64/x86 build tools (Latest)
+* [Visual Studio](https://visualstudio.microsoft.com/) 2026
+  * Version 18.7.0 (or greater) 
+  * Windows 11 SDK (minimum 10.0.26100.0)
+  * C++ ATL for latest build tools (x86 & x64)
+  * MSVC v145 - VS 2026 C++ x64/x86 build tools (Latest)
 * [Git for Windows](https://gitforwindows.org/)
-* [CMake](https://cmake.org/) 3.28 or newer
+* [CMake](https://cmake.org/) 4.2 or newer
 
 ## Configure Build Project
 
@@ -68,11 +68,11 @@ If you want to use the Virtual Camera created by this build, you will have to ru
 
 ## Integrating clang-format into Visual Studio
 
-Use of `clang-format` is required for pull requests, and OBS targets the version shipped with Visual Studio 2022 17.13, `clang-format 19.1.1`. If you are using Visual Studio 2022 17.13, it should automatically format code for you.
+Use of `clang-format` is required for pull requests, and OBS targets the version shipped with Visual Studio 2026 18.7, `clang-format 22.1.3`. If you are using Visual Studio 2026 18.7, it should automatically format code for you.
 
-To configure any other Visual Studio installation to use `clang-format 19.1.1`:
+To configure any other Visual Studio installation to use `clang-format 22.1.3`:
 
-1. Download and install [LLVM 19.1.1](https://releases.llvm.org/).
+1. Download and install [LLVM 22.1.3](https://releases.llvm.org/).
 2. Run Visual Studio, select `Tools -> Options` from the menu.
     * Go to `Text Editor -> C/C++ -> Code Style -> Formatting -> General`.
     * Enable "Use custom clang-format.exe" and enter the file name, e.g. `C:\Program Files\LLVM\bin\clang-format.exe`.
