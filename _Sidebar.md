@@ -21,3 +21,4 @@
   * [Scripting Tutorial: Source Shake](Scripting-Tutorial-Source-Shake)
   * [Scripting Tutorial: Halftone Filter](Scripting-Tutorial-Halftone-Filter)
 * [Service Submission Guidelines](Service-Submission-Guidelines)
+* [Developing Custom Themes](OBS-Studio-Theme-System)
