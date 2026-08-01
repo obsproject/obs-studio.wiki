@@ -8,7 +8,7 @@ While the same requirements apply to services that wish to add a deeper integrat
 
 1. <ins>**You must be a representative of the service being added/updated**</ins>
 2. PRs must follow our [contribution guidelines](https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.rst) and [code of conduct](https://github.com/obsproject/obs-studio/blob/master/COC.rst)
-3. Only RTMP, RTMPS, and HLS based ingests are currently allowed. FTL has been deprecated and PRs for new services will no longer be accepted.
+3. Only RTMP, RTMPS, and HLS based ingests are currently allowed.
 4. If your service is available to the public, some adoption should be visible to warrant the inclusion in OBS
 5. Your service must be released and have documentation available
     1. *For public/user-generated content services:* Final release or open alpha/beta/etc., closed testing stages are not permitted
@@ -121,7 +121,7 @@ When making the PR be sure to follow the PR guidelines outlined in the PR templa
 | `recommended.bitrate matrix[].fps`         | Framerate (integer)                                                                                                   |
 | `recommended.bitrate matrix[].max bitrate` | Maximum bitrate in kbps                                                                                               |
 
-**Note:** The default for `supported video codecs` depends on the outputs. For RTMP this is AV1, HEVC, and H.264 as of [PR 8522](https://github.com/obsproject/obs-studio/pull/8522), for SRT/RIST/HLS output this is HEVC and H.264, and for FTL this is H.264 only. If your service does not support all of these codecs this key must be specified and only include supported ones.
+**Note:** The default for `supported video codecs` depends on the outputs. For RTMP this is AV1, HEVC, and H.264 as of [PR 8522](https://github.com/obsproject/obs-studio/pull/8522) and for SRT/RIST/HLS output this is HEVC and H.264. If your service does not support all of these codecs this key must be specified and only include supported ones.
 
 ### Full example utilising all properties
 ```json
