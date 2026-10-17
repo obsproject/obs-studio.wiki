@@ -10,6 +10,8 @@
 * [Git for Windows](https://gitforwindows.org/)
 * [CMake](https://cmake.org/) 4.2 or newer
 
+**WARNING**: CMake 4.5.0-rc1 has a known issue that generator expressions cannot be properly expanded. Use older version (like 4.4.4) instead.
+
 ## Configure Build Project
 
 1. Clone the repository including **submodules**:
