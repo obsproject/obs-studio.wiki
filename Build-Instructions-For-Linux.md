@@ -45,6 +45,7 @@ sudo apt install \
        libva-dev \
        libvlc-dev \
        libvpl-dev \
+       libffmpeg-nvenc-dev \
        libdrm-dev \
        nlohmann-json3-dev \
        libwebsocketpp-dev \
